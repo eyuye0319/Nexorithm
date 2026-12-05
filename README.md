@@ -247,10 +247,10 @@ npm run dev                   # http://localhost:5173  (proxies /api to :4000)
 
 | Role | Email |
 |---|---|
-| Super Admin | `superadmin@safeher.demo` |
-| Legal admin | `legal@safeher.demo` |
-| Healthcare admin | `health@safeher.demo` |
-| Psychological admin | `psych@safeher.demo` |
+| Super Admin | `wubgzer@kelela.demo` |
+| Legal admin | `wubgzer.legal@kelela.demo` |
+| Healthcare admin | `wubgzer.health@kelela.demo` |
+| Psychological admin | `wubgzer.psych@kelela.demo` |
 | Survivor | `survivor@safeher.demo` |
 
 Without SMTP configured, the 8-character sign-in code is printed in the **server terminal**. This happens only in development.

@@ -136,13 +136,13 @@ Every review, edit and verification is written to the append-only audit log.
    - Show the welcome message, the privacy notice, the 8 shortcuts, the language selector and the microphone.
 2. **An unreviewed source.** Ask *"What does Article 35 of the Ethiopian Constitution say?"*
    - Kelela says the article is in the library but not yet verified by a legal reviewer.
-3. **Legal admin approves it.** Sign in as `legal@safeher.demo` (the code appears in the server terminal) and open **Content review**.
+3. **Legal admin approves it.** Sign in as `wubgzer.legal@kelela.demo` (the code appears in the server terminal) and open **Content review**.
    - Expand the Constitution, compare Article 35 with the linked source, and approve the document and the article.
 4. **Ask again.** Kelela now explains Article 35 and shows a **source card** linking to the official text.
 5. **Language switch.** Type *"የሴቶች መብት ምንድን ነው?"*
    - Kelela switches to Amharic and notes that the official text is in English only.
 6. **Psychological support.** Ask *"I feel afraid after harassment"*, then *"Can you recommend a book about trauma?"*
-   - Approve a book as `psych@safeher.demo` and ask again: a **book card** appears with its content warning.
+   - Approve a book as `wubgzer.psych@kelela.demo` and ask again: a **book card** appears with its content warning.
 7. **Health.** Ask *"What medicine should I take?"*
    - Kelela gives a fixed referral, recommends no medicine, and shows the center card.
 8. **Location.** Ask *"Find a nearby One-Stop Center"* and press **Use my location**, or type *Adama*.

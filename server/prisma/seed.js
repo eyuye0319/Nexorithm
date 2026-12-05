@@ -105,10 +105,10 @@ async function main() {
   }
 
   // ─── Demo accounts (fictional) ───
-  const superAdmin = await upsertUser({ email: 'superadmin@safeher.demo', role: 'SUPER_ADMIN', fullName: 'Demo Coordinator', department: null, title: 'One-Stop Center Coordinator (fictional)', centerId: center.id });
-  await upsertUser({ email: 'legal@safeher.demo', role: 'LEGAL_ADMIN', fullName: 'Demo Legal Officer', department: 'LEGAL', title: 'Legal officer (fictional)', centerId: center.id });
-  await upsertUser({ email: 'health@safeher.demo', role: 'MEDICAL_ADMIN', fullName: 'Demo Health Officer', department: 'HEALTHCARE', title: 'Health officer (fictional)', centerId: center.id });
-  await upsertUser({ email: 'psych@safeher.demo', role: 'PSYCH_ADMIN', fullName: 'Demo Counsellor', department: 'PSYCHOLOGICAL', title: 'Counsellor (fictional)', centerId: center.id });
+  const superAdmin = await upsertUser({ email: 'wubgzer@kelela.demo', role: 'SUPER_ADMIN', fullName: 'Wubgzer', department: null, title: 'One-Stop Center Coordinator (Super Admin)', centerId: center.id });
+  await upsertUser({ email: 'wubgzer.legal@kelela.demo', role: 'LEGAL_ADMIN', fullName: 'Wubgzer (Legal)', department: 'LEGAL', title: 'Legal officer', centerId: center.id });
+  await upsertUser({ email: 'wubgzer.health@kelela.demo', role: 'MEDICAL_ADMIN', fullName: 'Wubgzer (Healthcare)', department: 'HEALTHCARE', title: 'Health officer', centerId: center.id });
+  await upsertUser({ email: 'wubgzer.psych@kelela.demo', role: 'PSYCH_ADMIN', fullName: 'Wubgzer (Psychological)', department: 'PSYCHOLOGICAL', title: 'Counsellor', centerId: center.id });
   await upsertUser({ email: 'survivor@safeher.demo', role: 'SURVIVOR', fullName: 'Demo User' });
 
   // ─── Verified knowledge base (general guidance; to be reviewed by the center's professionals) ───
@@ -133,7 +133,7 @@ async function main() {
   await ingestKnowledge(prisma);
 
   console.log('\nSeed complete. DEMO accounts (fictional) — password:', process.env.SEED_DEMO_PASSWORD ? '(from SEED_DEMO_PASSWORD)' : DEMO_PASSWORD);
-  console.log('  superadmin@safeher.demo · legal@safeher.demo · health@safeher.demo · psych@safeher.demo · survivor@safeher.demo');
+  console.log('  wubgzer@kelela.demo · wubgzer.legal@kelela.demo · wubgzer.health@kelela.demo · wubgzer.psych@kelela.demo · survivor@safeher.demo');
 }
 
 main().catch((e) => { console.error(e); process.exit(1); }).finally(() => prisma.$disconnect());
