@@ -1,0 +1,153 @@
+{
+  "document": {
+    "slug": "anti-trafficking-proclamation-1178-2020",
+    "title": "Prevention and Suppression of Trafficking in Persons and Smuggling of Persons Proclamation No. 1178/2020",
+    "documentType": "PROCLAMATION",
+    "proclamationNumber": "1178/2020",
+    "issuingAuthority": "House of Peoples' Representatives of the Federal Democratic Republic of Ethiopia (signed by Sahle-Work Zewde, President of the FDRE; spelled 'SAHLEWORK ZEWDIE' in the source); Federal Negarit Gazette 26th Year No. 31",
+    "publicationDate": "2020-04-01",
+    "sourceUrl": "https://sherloc.unodc.org/cld/uploads/res/document/proclamation_no_11782020_prevention_and_suppression_of_trafficking_in_persons_and_smuggling_of_persons_proclamation_html/Proc.1178_Preven_supp._of_Traffic._in_person_Smuggling.pdf",
+    "sourceNote": "English text taken from a bilingual (Amharic/English) copy of the Federal Negarit Gazette 26th Year No. 31, Addis Ababa, 1st April 2020 (Page 12,434 ff.), hosted on UNODC SHERLOC (text layer extracted with pdftotext). NOTE ON TITLE: the official short title (Art. 1) is 'Prevention and Suppression of Trafficking in Persons and Smuggling of Persons Proclamation No. 1178/2020' - 'Smuggling of Persons', not 'Smuggling of Migrants' (the latter is the title of the repealed Proclamation No. 909/2015). No second independent copy was loaded for cross-checking. Grammar and spelling errors in the official English text are kept verbatim; '[...]' was not needed. Only whitespace was normalised and words hyphenated across line breaks were joined.",
+    "language": "en",
+    "retrievedAt": "2026-12-05"
+  },
+  "articles": [
+    {
+      "articleNumber": "2(2)",
+      "articleTitle": "Definitions - Slavery",
+      "originalText": "\"Slavery\" means the status or condition of a person over whom any or all the powers attaching to the right of ownership are exercised;",
+      "sourceUrl": "https://sherloc.unodc.org/cld/uploads/res/document/proclamation_no_11782020_prevention_and_suppression_of_trafficking_in_persons_and_smuggling_of_persons_proclamation_html/Proc.1178_Preven_supp._of_Traffic._in_person_Smuggling.pdf",
+      "topics": ["trafficking"],
+      "simplifiedExplanation": "In this law, slavery means a situation where someone treats another person as if they owned them."
+    },
+    {
+      "articleNumber": "2(3)",
+      "articleTitle": "Definitions - Servitude",
+      "originalText": "\"Servitude\" means the conditions or the obligations to work or to render services from which the person cannot escape, prevent or alter;",
+      "sourceUrl": "https://sherloc.unodc.org/cld/uploads/res/document/proclamation_no_11782020_prevention_and_suppression_of_trafficking_in_persons_and_smuggling_of_persons_proclamation_html/Proc.1178_Preven_supp._of_Traffic._in_person_Smuggling.pdf",
+      "topics": ["trafficking"],
+      "simplifiedExplanation": "Servitude means being made to work or provide services under conditions the person cannot escape, stop or change."
+    },
+    {
+      "articleNumber": "2(4)",
+      "articleTitle": "Definitions - Sexual or other forms of sexual activities",
+      "originalText": "\"Sexual or other forms of sexual activities\" means pimping out, using or deploying a person for prostitution, or causing a person to engage in immoral acts, especially by exhibiting one's nakedness or sexual parts for the view of others, including the recording of these acts through the use of a photograph, video, audio or any other means for the purpose of distribution;",
+      "sourceUrl": "https://sherloc.unodc.org/cld/uploads/res/document/proclamation_no_11782020_prevention_and_suppression_of_trafficking_in_persons_and_smuggling_of_persons_proclamation_html/Proc.1178_Preven_supp._of_Traffic._in_person_Smuggling.pdf",
+      "topics": ["sexual_exploitation", "trafficking"],
+      "simplifiedExplanation": "This term covers using a person for prostitution or pimping them out. It also covers making a person expose their body or sexual parts for others to see, including photographing or recording this to share it."
+    },
+    {
+      "articleNumber": "2(5)",
+      "articleTitle": "Definitions - Labor exploitation of children",
+      "originalText": "\"Labor exploitation of children\" means causing a child to work or provide a service in a manner other than those permitted by law or contrary to the age or physical strength of the child;",
+      "sourceUrl": "https://sherloc.unodc.org/cld/uploads/res/document/proclamation_no_11782020_prevention_and_suppression_of_trafficking_in_persons_and_smuggling_of_persons_proclamation_html/Proc.1178_Preven_supp._of_Traffic._in_person_Smuggling.pdf",
+      "topics": ["trafficking"],
+      "simplifiedExplanation": "Labour exploitation of children means making a child work or provide services in ways the law does not allow, or in ways not suited to the child's age or physical strength."
+    },
+    {
+      "articleNumber": "2(7)",
+      "articleTitle": "Definitions - Victim",
+      "originalText": "\"Victim\" means a person subjected to one or more of the criminal offences stipulated under this Proclamation and having suffered physical, psychological or economic harm, or violation of rights; or though not suffered from such harm or not subject to such violation for the purpose of providing protection and support provided under this proclamation includes person vulnerable or exposed to the crime;",
+      "sourceUrl": "https://sherloc.unodc.org/cld/uploads/res/document/proclamation_no_11782020_prevention_and_suppression_of_trafficking_in_persons_and_smuggling_of_persons_proclamation_html/Proc.1178_Preven_supp._of_Traffic._in_person_Smuggling.pdf",
+      "topics": ["trafficking", "victim_protection"],
+      "simplifiedExplanation": "A victim is a person who suffered physical, psychological or economic harm, or a violation of rights, from a crime in this law. For protection and support under this law, a victim also includes a person who is vulnerable or exposed to the crime, even if not yet harmed."
+    },
+    {
+      "articleNumber": "2(10)",
+      "articleTitle": "Definitions - Child",
+      "originalText": "\"Child\" means any person under the age of 18 years;",
+      "sourceUrl": "https://sherloc.unodc.org/cld/uploads/res/document/proclamation_no_11782020_prevention_and_suppression_of_trafficking_in_persons_and_smuggling_of_persons_proclamation_html/Proc.1178_Preven_supp._of_Traffic._in_person_Smuggling.pdf",
+      "topics": ["trafficking"],
+      "simplifiedExplanation": "In this law, a child is anyone under 18 years of age."
+    },
+    {
+      "articleNumber": "3",
+      "articleTitle": "Act of Trafficking in Persons",
+      "originalText": "1/ Any person who holds another person in slavery or practices similar to slavery, servitude or debt bondages; exploited in removing organs or prostitution or other forms of sexual activities of another person; engages another person in forced labor or service, begging or criminal act, forced marriage, surrogacy, or exploited children in labor, or commit exploitation similar to these acts shall be punishable with Seven years to Fifteen years of rigorous imprisonment and fine from Twenty Thousand to One Hundred Thousand Birr. 2/ A person who pass through a criminal process stipulated under Sub-Article (1) of this Article, whether the exploitation is started or completed, the perpetrator as well as his collaborates shall be punishable with rigorous imprisonment from Seven years to Twelve years and with fine from Forty Thousand to One Hundred Thousand Birr. 3/ The recruitment, transportation, transferring, harboring, hiding or receipt of a child for the purpose of exploitation shall be considered \"trafficking in persons\" even if this does not involve any of the means mentioned in Sub-article (2) of this Article; 4/ If the means mentioned under Sub-Article (2) of this Article have been used, the fact that the victim is consented or have the knowledge to the exploitation shall not relief the perpetrator from criminal liability. 5/ For the purpose of this sub-section `means mentioned` means threat or use of force or other means of coercion, or abduction, fraud, of deception, abuse of power or of a position of vulnerability, or by the giving or receiving of payments or benefits to achieve the consent of a person having control over the person.",
+      "sourceUrl": "https://sherloc.unodc.org/cld/uploads/res/document/proclamation_no_11782020_prevention_and_suppression_of_trafficking_in_persons_and_smuggling_of_persons_proclamation_html/Proc.1178_Preven_supp._of_Traffic._in_person_Smuggling.pdf",
+      "topics": ["trafficking", "sexual_exploitation", "forced_marriage", "abduction"],
+      "simplifiedExplanation": "It is a crime to hold someone in slavery or servitude, or to exploit them through prostitution or other sexual activities, forced labour, begging, forced marriage, surrogacy, organ removal or child labour; the punishment is 7 to 15 years of rigorous imprisonment and a fine. Recruiting, moving, hiding or receiving a child for exploitation counts as trafficking even without threats, force, fraud or similar means. When such means are used, the victim's consent or knowledge does not free the offender from criminal liability."
+    },
+    {
+      "articleNumber": "4(1)",
+      "articleTitle": "Aggravating Circumstances",
+      "originalText": "Where the crime stipulated under Article 3(1) or (2) of this Proclamation is committed:- a) against a child or mentally ill or physically disabled; b) by using drugs, medicine or weapons; c) by a public official or civil servant and the person committed the offence by abusing the powers entrusted to him; or d) by an organization licensed to conduct domestic or foreign employment services by abusing its license; the punishment shall be rigorous imprisonment from Ten years to Twenty years and a fine from Thirty Thousand to One Hundred Thousand Birr.",
+      "sourceUrl": "https://sherloc.unodc.org/cld/uploads/res/document/proclamation_no_11782020_prevention_and_suppression_of_trafficking_in_persons_and_smuggling_of_persons_proclamation_html/Proc.1178_Preven_supp._of_Traffic._in_person_Smuggling.pdf",
+      "topics": ["trafficking"],
+      "simplifiedExplanation": "Trafficking is punished more heavily, with 10 to 20 years of rigorous imprisonment and a fine, in certain cases. These are when the victim is a child or a person with a mental illness or physical disability, when drugs or weapons are used, or when a public official or a licensed employment agency abuses its power or licence."
+    },
+    {
+      "articleNumber": "6",
+      "articleTitle": "Presuming Purpose of Exploitation",
+      "originalText": "Where it is proved that a person recruit, transport, transfer, harbor, hide or receive another person using means mentioned under Article 3(2) of this Proclamation; or without using means mentioned commit such act against child; presumption may be made on basis of circumstantial evidence for which exploitation purpose the person committed such act.",
+      "sourceUrl": "https://sherloc.unodc.org/cld/uploads/res/document/proclamation_no_11782020_prevention_and_suppression_of_trafficking_in_persons_and_smuggling_of_persons_proclamation_html/Proc.1178_Preven_supp._of_Traffic._in_person_Smuggling.pdf",
+      "topics": ["trafficking"],
+      "simplifiedExplanation": "If it is proved that someone recruited, moved, hid or received a person using the means listed in the law, or did so to a child, the court may infer the exploitation purpose from circumstantial evidence."
+    },
+    {
+      "articleNumber": "7",
+      "articleTitle": "Exploitation of the Prostitution of Others",
+      "originalText": "Apart from the circumstances stipulated under Articles 3 and 4 of this Proclamation, any person for the purpose of benefiting from the prostitution or immorality of another or to gratify the sexual passions of another, causes another to engage in prostitution, acts as go between, procures, keeps in a brothel, uses or rents out his residence or place of business for this purpose in whole or in part or uses the prostitution or immorality of another in any other manner shall be punishable with rigorous imprisonment from one year to five years and fine from Ten Thousand to Fifty Thousand Birr.",
+      "sourceUrl": "https://sherloc.unodc.org/cld/uploads/res/document/proclamation_no_11782020_prevention_and_suppression_of_trafficking_in_persons_and_smuggling_of_persons_proclamation_html/Proc.1178_Preven_supp._of_Traffic._in_person_Smuggling.pdf",
+      "topics": ["sexual_exploitation"],
+      "simplifiedExplanation": "It is a crime to make money from another person's prostitution, for example by pushing someone into prostitution, acting as a go-between, keeping a brothel or renting out a place for it. The punishment is 1 to 5 years of rigorous imprisonment and a fine."
+    },
+    {
+      "articleNumber": "19(3)",
+      "articleTitle": "Protection of Persons Vulnerable to Danger",
+      "originalText": "Where the police discover victims in conducting the measures stipulated under the provisions of Sub-Article (1) of this Article, shall transport the victim to centers where he can receive appropriate care and support.",
+      "sourceUrl": "https://sherloc.unodc.org/cld/uploads/res/document/proclamation_no_11782020_prevention_and_suppression_of_trafficking_in_persons_and_smuggling_of_persons_proclamation_html/Proc.1178_Preven_supp._of_Traffic._in_person_Smuggling.pdf",
+      "topics": ["trafficking", "victim_protection", "referral"],
+      "simplifiedExplanation": "When police find victims during searches or border checks, they must take the victims to centres where they can receive proper care and support."
+    },
+    {
+      "articleNumber": "19(4)",
+      "articleTitle": "Protection of Persons Vulnerable to Danger",
+      "originalText": "The police may order any governmental and non-governmental medical institution to avail proper medical treatment to victims suffering serious illness or injury discovered in undertaking the responsibilities under Sub-Article (1) of this Article.",
+      "sourceUrl": "https://sherloc.unodc.org/cld/uploads/res/document/proclamation_no_11782020_prevention_and_suppression_of_trafficking_in_persons_and_smuggling_of_persons_proclamation_html/Proc.1178_Preven_supp._of_Traffic._in_person_Smuggling.pdf",
+      "topics": ["trafficking", "victim_protection"],
+      "simplifiedExplanation": "Police can order any government or non-government medical facility to give proper treatment to victims they find who are seriously ill or injured."
+    },
+    {
+      "articleNumber": "23",
+      "articleTitle": "Returning Victims",
+      "originalText": "1/ The Ministry of Foreign Affairs shall have the responsibility, in collaboration with the appropriate governmental and non-governmental organizations, to repatriate to Ethiopia victims who are Ethiopian nationals found in foreign countries. 2/ Where the victim has been detained or arrested in foreign country, the Ethiopian diplomatic mission in the country the victim located or works close to the location shall, in collaboration with concerned bodies, exert all possible efforts to have the victim released and repatriated to Ethiopia. 3/ Ministry of Labor and Social Affairs and the labor and social affairs offices at all levels shall, in collaboration with the appropriate governmental and non-governmental organizations, return victims located within the country by providing the necessary support as the situation they hold as well as repatriated from abroad to their respective localities. 4/ Without prejudice to the provisions of other laws on visa, travel documents and other matters, where a victim who is a foreign national found in Ethiopia, the Ministry of Foreign Affairs shall, in collaboration with the appropriate bodies and the diplomatic mission of the concerned country, facilitate the repatriation of the victim to his country of origin.",
+      "sourceUrl": "https://sherloc.unodc.org/cld/uploads/res/document/proclamation_no_11782020_prevention_and_suppression_of_trafficking_in_persons_and_smuggling_of_persons_proclamation_html/Proc.1178_Preven_supp._of_Traffic._in_person_Smuggling.pdf",
+      "topics": ["trafficking", "victim_protection"],
+      "simplifiedExplanation": "The Ministry of Foreign Affairs must bring Ethiopian victims found abroad back to Ethiopia, and Ethiopian embassies must try to get detained victims released and returned. The Ministry of Labor and Social Affairs and its offices must help victims inside the country, and those returned from abroad, get back to their home areas with the support they need. Foreign victims found in Ethiopia are helped to return to their own country."
+    },
+    {
+      "articleNumber": "24",
+      "articleTitle": "Protection and Rehabilitation of Victims",
+      "originalText": "1/ Victims shall:- a) receive the necessary protection and support; the protection and support accorded shall be in consideration of the victims situation, particularly shall take in to account the vulnerability and special needs of women, children, person with mental problem and disabilities. b) be treated in a manner protective of their privacy and dignity and provided appropriate health, social services, legal and psychological counseling and support, temporary shelter, and other similar services. c) have the right to information on the nature of protection and support to be accorded, and status of the case during investigation and prosecution. d) not be placed in a police station, detention center or prison facility under any circumstances. 2/ Unless the situation of the victim so compels or the presence of the victim is necessary for the trial process and the victim is willing to give testimony, the victim shall not be placed in a temporary shelter for an extended period. 3/ The Authorities entrusted with power to prevent, investigate, prosecute or give judicial proceeding regarding crimes stipulated under this Proclamation shall have the responsibility to refer victim in contact, taking in to account situation of the victim, to an institution where the victim can get better support and care. 4/ The Federal Urban Employment Creation and Food Security Agency, in collaboration with the appropriate governmental and non-governmental bodies, provide necessary rehabilitation support to victims residing in urban areas. 5/ The Rural Employment Creation and Food Security Agency in collaboration with the appropriate governmental and non-governmental bodies, provide necessary rehabilitation support to victims residing in rural areas. 6/ Without prejudice to the provisions regarding refugees provided in other laws, where a victim who is a foreign national found in Ethiopia not having permanent residence permit shall receive the appropriate support with the exception victims economic empowerment rehabilitation service. He may also, as appropriate, be provided with a temporary residence permit.",
+      "sourceUrl": "https://sherloc.unodc.org/cld/uploads/res/document/proclamation_no_11782020_prevention_and_suppression_of_trafficking_in_persons_and_smuggling_of_persons_proclamation_html/Proc.1178_Preven_supp._of_Traffic._in_person_Smuggling.pdf",
+      "topics": ["trafficking", "victim_protection", "confidentiality", "referral"],
+      "simplifiedExplanation": "Victims must get protection and support suited to their situation, with attention to the needs of women, children and people with mental or physical disabilities. They must be treated with privacy and dignity and get health, social, legal and psychological support and temporary shelter. They have a right to information about their case, and they must never be held in a police station, detention centre or prison. Authorities dealing with these crimes must refer victims to institutions that can give them better support and care, and government agencies provide rehabilitation support in urban and rural areas."
+    },
+    {
+      "articleNumber": "25",
+      "articleTitle": "Protection of Witnesses",
+      "originalText": "Where the life or property of any person or his family is endangered for being a witness or whistleblower of an offence stipulated under this proclamation, protection shall be given in accordance with the protection of Witnesses and Whistleblowers of Criminal Offences Proclamation No.699/2010.",
+      "sourceUrl": "https://sherloc.unodc.org/cld/uploads/res/document/proclamation_no_11782020_prevention_and_suppression_of_trafficking_in_persons_and_smuggling_of_persons_proclamation_html/Proc.1178_Preven_supp._of_Traffic._in_person_Smuggling.pdf",
+      "topics": ["victim_protection"],
+      "simplifiedExplanation": "If a witness or whistleblower in one of these crimes, or their family, is in danger, they are protected under the Witnesses and Whistleblowers Protection Proclamation No. 699/2010."
+    },
+    {
+      "articleNumber": "26",
+      "articleTitle": "Compensation",
+      "originalText": "1/ The court may, in addition to the fines and penalties imposed upon passing verdict of guilty for offences stipulated under this proclamation, award compensation to the victim for harm suffered including medical, transport and other relevant cost incurred by the victim as well as by other parties to rescue and care the victim. 2/ The court may award compensation of moral damages from One Thousand to Fifty Thousand Birr for victims suffered moral damage for reason of commission of crimes stipulated under this Proclamation. 3/ The compensation to be awarded in accordance with this Article may not under any circumstances be less than the amount paid by the victim to the perpetrator, income gained by the act or income lost or future lose by the victim due to the offence committed. 4/ The court may entertain the issue of compensation together with or as separate from the criminal file by its own initiation or application of public prosecutor. 5/ Where the court has rewarded compensation to the victim in accordance with this Article and ascertained that the accused is incapable to cover it, the court may, in accordance with amount and condition set by the Regulations to be issued by the Council of Ministers, order that the compensation and expenses be paid from the fund for the victim and other parties incurred cost on behalf of the victim. 6/ Where payment made from fund in accordance with Sub-Article (5) of this Article is not in full amount of compensation, the victim may demand payment of the difference from the accused when he is capable to pay. The state also may demand reimbursement for payments made from the fund to the victim.",
+      "sourceUrl": "https://sherloc.unodc.org/cld/uploads/res/document/proclamation_no_11782020_prevention_and_suppression_of_trafficking_in_persons_and_smuggling_of_persons_proclamation_html/Proc.1178_Preven_supp._of_Traffic._in_person_Smuggling.pdf",
+      "topics": ["trafficking", "victim_protection"],
+      "simplifiedExplanation": "When an offender is convicted, the court may order compensation to the victim for harm suffered, including medical and transport costs, and for moral damage (1,000 to 50,000 Birr). Compensation may not be less than what the victim paid the offender or lost because of the crime. If the offender cannot pay, the court may order payment from the victims' fund, and the victim can later claim any remaining amount from the offender."
+    },
+    {
+      "articleNumber": "29",
+      "articleTitle": "Objective (of the Fund)",
+      "originalText": "The objective of the Fund shall be: 1/ to cover the costs of medical, psychological and legal counsel, transportation and other services for victims; 2/ to provide material support to victims; 3/ to provide technical training and support for the economic empowerment of victims; 4/ to provide support for an effort to locate families and reintegrate victims with their families and communities; 5/ for the construction of temporary shelters to victims; and 6/ to pay compensation determined by the court in accordance with Regulations to be issued by the Council of Ministers.",
+      "sourceUrl": "https://sherloc.unodc.org/cld/uploads/res/document/proclamation_no_11782020_prevention_and_suppression_of_trafficking_in_persons_and_smuggling_of_persons_proclamation_html/Proc.1178_Preven_supp._of_Traffic._in_person_Smuggling.pdf",
+      "topics": ["trafficking", "victim_protection"],
+      "simplifiedExplanation": "The law sets up a fund for victims. It pays for medical, psychological and legal counselling, transport and other services, and gives material support and training for economic empowerment. It also helps find victims' families and reintegrate victims, builds temporary shelters, and pays court-ordered compensation."
+    }
+  ],
+  "notFound": []
+}
