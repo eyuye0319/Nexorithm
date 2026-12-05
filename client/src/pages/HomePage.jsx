@@ -14,7 +14,7 @@ export default function HomePage() {
       {/* Hero */}
       <section className="relative overflow-hidden">
         <div className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(60rem_30rem_at_85%_-10%,#E8D9FD_0%,transparent_60%),radial-gradient(40rem_25rem_at_0%_100%,#F1E8FE_0%,transparent_60%)]" aria-hidden="true" />
-        <div className="container-page grid items-center gap-12 py-14 md:py-20 lg:grid-cols-[1.1fr_1fr]">
+        <div className="container-page grid items-center gap-12 py-14 md:py-20 lg:grid-cols-[1fr_1.15fr]">
           <div>
             <h1 className="text-4xl font-extrabold leading-[1.08] tracking-tight sm:text-5xl lg:text-[3.6rem]">
               <span className="bg-gradient-to-br from-ink via-brand-darker to-brand bg-clip-text text-transparent">{t('home.heroTitle')}</span>
@@ -97,9 +97,9 @@ function HeroImage() {
   return (
     <div className="relative mx-auto w-full max-w-md lg:max-w-none">
       <div className="absolute -inset-4 rounded-[2.75rem] bg-gradient-to-br from-lavender/60 via-lilac/60 to-transparent blur-2xl" aria-hidden />
-      <div className="relative aspect-[4/5] overflow-hidden rounded-[2.25rem] shadow-2xl shadow-brand-darker/20 ring-1 ring-white/60 sm:aspect-[5/5] lg:aspect-[4/4.4]">
+      <div className="relative aspect-[3/2] overflow-hidden rounded-[2.25rem] shadow-2xl shadow-brand-darker/20 ring-1 ring-white/60 ">
         {!failed ? (
-          <img src="/images/hero.jpg" alt={t('home.heroImageAlt')} onError={() => setFailed(true)} className="h-full w-full object-cover" loading="eager" />
+          <img src="/images/hero.jpg" alt={t('home.heroImageAlt')} onError={() => setFailed(true)} className="h-full w-full object-cover object-[50%_40%]" loading="eager" />
         ) : (
           <div className="grid h-full w-full place-items-center bg-gradient-to-br from-lilac via-pale to-white">
             <Logo className="h-28 w-28 opacity-90" />
