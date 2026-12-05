@@ -1,0 +1,56 @@
+[
+  {
+    "topic": "gbv_basics",
+    "title": "What is gender-based violence (GBV)?",
+    "keywords": ["gbv", "gender-based violence", "what is", "abuse", "violence", "harassment"],
+    "content": "Gender-based violence is any harmful act directed at a person because of their gender. It includes physical violence (hitting, beating), sexual violence (harassment, assault, rape, unwanted touching), psychological or emotional abuse (threats, insults, controlling behaviour, intimidation), economic abuse (controlling money or work), and harmful practices such as child marriage and female genital mutilation. It can happen at home, at school, at work, in public places, and online. GBV is never the survivor's fault. Every survivor deserves respect, safety and support, and has the right to decide what to do next."
+  },
+  {
+    "topic": "reporting",
+    "title": "How to report an incident on Kelela",
+    "keywords": ["report", "how to report", "submit", "anonymous", "reference number", "tracking code", "track"],
+    "content": "1. Open \"Report an Incident\" and choose Online Harassment or Physical Harassment.\n2. Describe what happened in your own words. Only share what you are comfortable sharing.\n3. You can stay anonymous. Contact details are optional.\n4. You can attach evidence (screenshots, photos, audio, PDF) if you have it. Evidence is optional and is stored encrypted.\n5. Choose the support you want: legal, healthcare, psychological or protection. Only the departments you choose will be involved, and only with your consent.\n6. Location sharing is optional and only happens if you allow it.\n7. After submitting you receive a reference number and a private tracking code. Keep them somewhere safe; use them on \"Track my report\" to follow progress and exchange messages with the coordinator.\nReporting is your choice. You can also just ask questions or look for support without reporting."
+  },
+  {
+    "topic": "legal",
+    "title": "Legal support options",
+    "keywords": ["legal", "lawyer", "police", "court", "rights", "justice", "legal aid"],
+    "content": "Through Kelela you can request legal support. The One-Stop Center coordinator can connect your case to the legal department, which can explain your options, help you understand the reporting process with police and the justice system, and support you if you decide to take legal action. You decide whether and when to involve the police or courts. Kelela AI cannot give legal advice or decide who is guilty; please speak with the legal team or a qualified lawyer for advice about your situation. Keeping a written record of dates, what happened, and any evidence (messages, photos, medical documents) can help if you decide to take legal steps later."
+  },
+  {
+    "topic": "healthcare",
+    "title": "Healthcare after violence",
+    "keywords": ["doctor", "hospital", "medical", "health", "injury", "pregnancy", "hiv", "pep", "rape", "sexual assault"],
+    "content": "If you were physically or sexually assaulted, getting medical care as soon as possible is important, even if you have no visible injuries. General guidance (not a medical diagnosis): after sexual violence, certain medicines to help prevent HIV infection work best when started as early as possible, ideally within 72 hours, and emergency contraception is most effective when taken as early as possible. Health workers can also treat injuries, test for and prevent other infections, and, if you wish, document injuries, which can help with legal steps. You can request healthcare support through Kelela and the coordinator will connect you with the healthcare department. Only a qualified health worker can give medical advice about your situation."
+  },
+  {
+    "topic": "psychological",
+    "title": "Emotional and psychological support",
+    "keywords": ["counselling", "counseling", "psychological", "trauma", "stress", "fear", "sleep", "sad", "anxiety", "depression"],
+    "content": "After violence it is common to feel fear, shame, anger, sadness, numbness, trouble sleeping or difficulty concentrating. These are normal reactions to a very abnormal experience, and they are not your fault. Talking to a trained counsellor can help. You can request psychological support through Kelela and the coordinator will connect you with the psychological support team. Small steps that may help: being with people you trust, keeping a simple daily routine, resting, and being kind to yourself. If you have thoughts of harming yourself, please reach out to someone you trust or a health worker right away, or use the Emergency help button."
+  },
+  {
+    "topic": "safety",
+    "title": "Practical safety planning",
+    "keywords": ["safe", "safety", "safety plan", "escape", "leave", "protect", "shelter"],
+    "content": "General safety ideas (choose only what feels safe for you):\n- Identify a safe place you could go quickly, and a trusted person you can call.\n- Agree on a code word with someone you trust that means \"I need help\".\n- Keep important documents, some money, and a charged phone somewhere you can reach quickly.\n- If someone monitors your phone, use a safer device and clear your browsing history after visiting Kelela.\n- Do not confront the person who harmed you if it may put you in danger.\nYou can request protection support when you submit a report, and the coordinator can discuss safer options with you."
+  },
+  {
+    "topic": "online_safety",
+    "title": "Online harassment and image-based abuse",
+    "keywords": ["online", "facebook", "telegram", "tiktok", "instagram", "blackmail", "photo", "image", "screenshot", "hacked", "fake account", "impersonation"],
+    "content": "Online harassment includes cyberbullying, sexual harassment, threats, blackmail (sextortion), sharing or threatening to share private images, stalking, and impersonation.\nWhat you can do:\n- Do not pay or send more images to a blackmailer; payment rarely stops the threats.\n- Save evidence before blocking: take screenshots showing the account name, the message and the date.\n- Use the platform's report tools to report the account and content.\n- Change your passwords, turn on two-step verification, and review privacy settings.\n- You can upload screenshots as evidence in an Online Harassment report on Kelela, and request legal or psychological support."
+  },
+  {
+    "topic": "emergency",
+    "title": "If you are in immediate danger",
+    "keywords": ["emergency", "danger", "help now", "urgent", "kill", "attack"],
+    "content": "If you are in immediate danger, your safety comes first. If you can, move to a safer place and contact a trusted person or emergency services. On Kelela you can press \"Emergency help\" to alert the One-Stop Center coordinator. You can choose whether to share your location. Kelela is not an emergency dispatch service: a request alerts the coordinator, who coordinates a response with partners, but it cannot guarantee that someone will arrive."
+  },
+  {
+    "topic": "app_help",
+    "title": "Using Kelela",
+    "keywords": ["account", "login", "sign in", "password", "dashboard", "language", "register", "privacy"],
+    "content": "You can use the chatbot, support directory and reporting without an account. Creating an account lets you see all your reports, department progress, notifications and messages on \"My dashboard\". Sign-in uses your password plus an 8-character code sent to your email. You can change the language at the top of every page (English, Amharic, Afaan Oromoo, Tigrinya). If someone else may check your device, use the \"Quick exit\" button, which leaves Kelela immediately, and clear your browsing history."
+  }
+]
