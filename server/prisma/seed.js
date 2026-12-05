@@ -104,11 +104,24 @@ async function main() {
     }
   }
 
-  // ─── Demo accounts (fictional) ───
-  const superAdmin = await upsertUser({ email: 'wubgzer@kelela.demo', role: 'SUPER_ADMIN', fullName: 'Wubgzer', department: null, title: 'One-Stop Center Coordinator (Super Admin)', centerId: center.id });
-  await upsertUser({ email: 'wubgzer.legal@kelela.demo', role: 'LEGAL_ADMIN', fullName: 'Wubgzer (Legal)', department: 'LEGAL', title: 'Legal officer', centerId: center.id });
-  await upsertUser({ email: 'wubgzer.health@kelela.demo', role: 'MEDICAL_ADMIN', fullName: 'Wubgzer (Healthcare)', department: 'HEALTHCARE', title: 'Health officer', centerId: center.id });
-  await upsertUser({ email: 'wubgzer.psych@kelela.demo', role: 'PSYCH_ADMIN', fullName: 'Wubgzer (Psychological)', department: 'PSYCHOLOGICAL', title: 'Counsellor', centerId: center.id });
+  // ─── Demo accounts ───
+  // Optional real inboxes (set on the host, e.g. Render): SEED_SUPERADMIN_EMAIL, SEED_LEGAL_EMAIL,
+  // SEED_HEALTH_EMAIL, SEED_PSYCH_EMAIL. The existing demo account is moved to that address, so sign-in
+  // codes reach a real person. Without them the fictional @kelela.demo addresses are used.
+  const accountEmail = async (demoEmail, envName) => {
+    const real = process.env[envName]?.trim().toLowerCase();
+    if (!real) return demoEmail;
+    const [demo, existing] = await Promise.all([
+      prisma.user.findUnique({ where: { email: demoEmail } }),
+      prisma.user.findUnique({ where: { email: real } }),
+    ]);
+    if (demo && !existing) await prisma.user.update({ where: { id: demo.id }, data: { email: real } });
+    return real;
+  };
+  const superAdmin = await upsertUser({ email: await accountEmail('wubgzer@kelela.demo', 'SEED_SUPERADMIN_EMAIL'), role: 'SUPER_ADMIN', fullName: 'Wubgzer', department: null, title: 'One-Stop Center Coordinator (Super Admin)', centerId: center.id });
+  await upsertUser({ email: await accountEmail('wubgzer.legal@kelela.demo', 'SEED_LEGAL_EMAIL'), role: 'LEGAL_ADMIN', fullName: 'Wubgzer (Legal)', department: 'LEGAL', title: 'Legal officer', centerId: center.id });
+  await upsertUser({ email: await accountEmail('wubgzer.health@kelela.demo', 'SEED_HEALTH_EMAIL'), role: 'MEDICAL_ADMIN', fullName: 'Wubgzer (Healthcare)', department: 'HEALTHCARE', title: 'Health officer', centerId: center.id });
+  await upsertUser({ email: await accountEmail('wubgzer.psych@kelela.demo', 'SEED_PSYCH_EMAIL'), role: 'PSYCH_ADMIN', fullName: 'Wubgzer (Psychological)', department: 'PSYCHOLOGICAL', title: 'Counsellor', centerId: center.id });
   await upsertUser({ email: 'survivor@safeher.demo', role: 'SURVIVOR', fullName: 'Demo User' });
 
   // ─── Verified knowledge base (general guidance; to be reviewed by the center's professionals) ───

@@ -39,8 +39,18 @@ services:
         sync: false   # paste in the Render dashboard; never commit it
       - key: SEED_DEMO_PASSWORD
         sync: false
+      - key: SEED_SUPERADMIN_EMAIL
+        sync: false   # real inbox of the Super Admin (receives sign-in codes)
+      - key: SEED_LEGAL_EMAIL
+        sync: false
+      - key: SEED_HEALTH_EMAIL
+        sync: false
+      - key: SEED_PSYCH_EMAIL
+        sync: false
       - key: SMTP_HOST
         sync: false
+      - key: SMTP_PORT
+        value: "587"
       - key: SMTP_USER
         sync: false
       - key: SMTP_PASS
