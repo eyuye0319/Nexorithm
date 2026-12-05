@@ -35,8 +35,9 @@ export const config = {
   maxEvidenceFiles: Number(process.env.MAX_EVIDENCE_FILES || 6),
   sessionTtlHours: 12,
   loginCodeTtlMinutes: 10,
-  // DEMO ONLY: let the Super Admin sign in with password alone. Ignored in production.
-  superAdminSkipCode: !isProd && process.env.SUPER_ADMIN_SKIP_CODE === 'true',
+  // Team decision (hackathon): the Super Admin signs in with email + password only, also in production.
+  // Every other role still needs the emailed code. Set SUPER_ADMIN_SKIP_CODE=false to require it again.
+  superAdminSkipCode: !isTest && process.env.SUPER_ADMIN_SKIP_CODE !== 'false',
   maxFailedLogins: 5,
   lockoutMinutes: 15,
   smtp: {

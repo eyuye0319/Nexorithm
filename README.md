@@ -293,7 +293,7 @@ All configuration lives in `server/.env`. Start from [`server/.env.example`](ser
 | `GEMINI_MODEL` | Default `gemini-3.5-flash`. |
 | `AI_TIMEOUT_MS` | Provider timeout (default 30000). |
 | `GEMINI_THINKING_LEVEL` | For Gemini 3 and later: `minimal`, `low`, `medium` or `high` (default `low`, for faster replies). |
-| `SUPER_ADMIN_SKIP_CODE` | Demo only: `true` lets the Super Admin sign in with the password alone (other roles still need the emailed code). Ignored when `NODE_ENV=production`. |
+| `SUPER_ADMIN_SKIP_CODE` | Default on: the Super Admin signs in with email and password only (team decision for the hackathon; every other role still needs the emailed code). Set `false` to require the code again. |
 | `AI_RETENTION_DAYS` | Days before chatbot conversations are deleted automatically (default 30). |
 | `CLIENT_DIST_DIR` | In production, the path to the built client (`../client/dist`). |
 
