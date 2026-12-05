@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
-  ShieldCheck, MessageCircleHeart, FileText, HeartHandshake, Search, Lock, EyeOff, UserCheck, MapPinOff, Keyboard, ArrowRight,
+  MessageCircleHeart, FileText, HeartHandshake, Search, Lock, EyeOff, UserCheck, MapPinOff, Keyboard, ArrowRight,
 } from 'lucide-react';
 import { Logo } from '../components/Logo.jsx';
 import { useI18n } from '../i18n/I18nProvider.jsx';
@@ -106,10 +106,6 @@ function HeroImage() {
           </div>
         )}
         {!failed && <div className="pointer-events-none absolute inset-0 bg-gradient-to-br from-pale/35 via-lilac/15 to-lavender/30" aria-hidden />}
-      </div>
-      <div className="absolute -bottom-5 left-6 flex items-center gap-2.5 rounded-2xl bg-white/95 px-4 py-3 shadow-xl shadow-brand-darker/10 ring-1 ring-lilac backdrop-blur sm:left-8">
-        <span className="grid h-9 w-9 place-items-center rounded-xl bg-emerald-50"><ShieldCheck className="h-5 w-5 text-success-dark" aria-hidden /></span>
-        <span className="text-sm font-semibold">{t('home.mockSecure')}</span>
       </div>
     </div>
   );
