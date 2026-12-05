@@ -38,7 +38,7 @@ export async function retrieveDirectory(intents) {
   const cats = [...new Set(intents.flatMap((i) => INTENT_TO_CATEGORY[i] ?? []))];
   const categories = cats.length ? cats : ['ONE_STOP'];
   const services = await prisma.supportService.findMany({
-    where: { isActive: true, category: { in: [...categories, 'EMERGENCY'] } },
+    where: { isActive: true, category: { in: [...categories, 'EMERGENCY'] }, OR: [{ centerId: null }, { center: { isActive: true } }] },
     include: { center: true },
     take: 12,
   });

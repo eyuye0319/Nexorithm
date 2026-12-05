@@ -49,7 +49,8 @@ async function loadConversation(token, userId, language) {
 
 function serviceLine(s, x) {
   const flag = x.isDemo ? ` (${s.demo})` : x.isVerified ? '' : ` (${s.pending})`;
-  return `• ${x.name}${x.phone ? ` — ${x.phone}` : ''}${flag}`;
+  const label = x.center ? `${x.center.name}, ${x.center.city}` : x.name;
+  return `• ${label}${x.phone ? ` — ${x.phone}` : ''}${flag}`;
 }
 
 /** Reply assembled only from reviewed content (used when the AI provider is unavailable). */
@@ -82,7 +83,9 @@ function fallbackAnswer({ s, language, articles, services, legal, resources, cen
     }).join('\n'));
     if (centers.mode === 'all') parts.push(s.askLocation);
   }
-  const listed = services.filter((x) => x.category !== 'EMERGENCY' || emergency).slice(0, 5);
+  const seenCenters = new Set();
+  const listed = services.filter((x) => x.category !== 'EMERGENCY' || emergency)
+    .filter((x) => !x.centerId || (!seenCenters.has(x.centerId) && seenCenters.add(x.centerId))).slice(0, 5);
   if (listed.length && !centers.centers.length) parts.push(s.servicesHeading + '\n' + listed.map((x) => serviceLine(s, x)).join('\n'));
   if (!parts.length) parts.push(s.fallbackNone);
   return parts.join('\n\n');

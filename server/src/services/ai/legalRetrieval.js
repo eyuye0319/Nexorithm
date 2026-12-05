@@ -77,9 +77,16 @@ export function detectDocumentHints(text) {
   return Object.entries(DOCUMENT_HINTS).filter(([, kws]) => includesAny(lower, kws)).map(([slug]) => slug);
 }
 
+/** General GBV wording ("which law covers GBV?") maps to the broad GBV topics. */
+const GENERAL_GBV = ['gbv', 'gender-based violence', 'gender based violence', 'violence against women', 'violence against girls',
+  'ጾታን መሰረት ያደረገ ጥቃት', 'ጾታ ተኮር ጥቃት', 'በሴቶች ላይ የሚደርስ ጥቃት', 'miidhaa saala irratti hundaa', 'miidhaa dubartoota irratti', 'ጾታዊ ዓመጽ', 'ኣብ ልዕሊ ደቂ ኣንስትዮ ዝፍጸም ዓመጽ'];
+const GENERAL_GBV_TOPICS = ['women_rights', 'bodily_integrity', 'security_of_person', 'sexual_violence', 'domestic_violence', 'harmful_practices'];
+
 export function detectLegalTopics(text) {
   const lower = text.toLowerCase();
-  return Object.entries(TOPIC_KEYWORDS).filter(([, kws]) => includesAny(lower, kws)).map(([t]) => t);
+  const found = Object.entries(TOPIC_KEYWORDS).filter(([, kws]) => includesAny(lower, kws)).map(([t]) => t);
+  if (includesAny(lower, GENERAL_GBV)) for (const t of GENERAL_GBV_TOPICS) if (!found.includes(t)) found.push(t);
+  return found;
 }
 
 export function isLegalQuestion(text, intents = []) {
