@@ -1,0 +1,49 @@
+# Render Blueprint for the Kelela API. The website is deployed separately on Vercel (client/vercel.json),
+# which forwards /api/* here so the browser sees one origin (cookies and CSRF checks keep working).
+databases:
+  - name: kelela-db
+    databaseName: kelela
+    plan: free
+
+services:
+  - type: web
+    name: kelela-api
+    runtime: node
+    rootDir: server
+    plan: free
+    buildCommand: npm ci && npx prisma generate && npx prisma migrate deploy
+    startCommand: npm start
+    healthCheckPath: /api/support/meta
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        fromDatabase: { name: kelela-db, property: connectionString }
+      - key: DIRECT_DATABASE_URL
+        fromDatabase: { name: kelela-db, property: connectionString }
+      - key: JWT_SECRET
+        generateValue: true
+      - key: EVIDENCE_TOKEN_SECRET
+        generateValue: true
+      - key: CODE_PEPPER
+        generateValue: true
+      - key: EVIDENCE_ENCRYPTION_KEY
+        sync: false   # 32 random bytes, base64 (see README §6)
+      - key: CLIENT_ORIGIN
+        sync: false   # your Vercel URL, e.g. https://kelela.vercel.app
+      - key: AI_PROVIDER
+        value: gemini
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash-lite
+      - key: GEMINI_API_KEY
+        sync: false   # paste in the Render dashboard; never commit it
+      - key: SEED_DEMO_PASSWORD
+        sync: false
+      - key: SMTP_HOST
+        sync: false
+      - key: SMTP_USER
+        sync: false
+      - key: SMTP_PASS
+        sync: false
+      - key: MAIL_FROM
+        value: Kelela <no-reply@example.org>
