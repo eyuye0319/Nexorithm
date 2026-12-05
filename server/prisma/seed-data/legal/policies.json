@@ -1,0 +1,130 @@
+{
+  "documents": [
+    {
+      "document": {
+        "slug": "national-policy-on-ethiopian-women-1993",
+        "title": "National Policy on Ethiopian Women",
+        "documentType": "POLICY",
+        "proclamationNumber": null,
+        "issuingAuthority": "The Transitional Government of Ethiopia, The Prime Minister's Office, Women's Affairs Sector",
+        "publicationDate": "1993-09",
+        "sourceUrl": "https://faolex.fao.org/docs/pdf/eth239863.pdf",
+        "sourceNote": "Full text loaded from the FAOLEX PDF (an electronic edition marked 'PUBLISHED BY: www.abyssinialaw.com'). Its cover reads 'The Transitional Government of Ethiopia / The prime Minister's Office / Women's Affairs Sector / Addis Ababa, Ethiopia / September, 1993'. The title is taken from the FAOLEX/UNEP-LEAP record ('National Policy on Ethiopian Women (1993)', https://leap.unep.org/en/countries/et/national-legislation/national-policy-ethiopian-women-1993) because no title line could be extracted from the PDF text layer. It is also cited under that title in the National Costed Roadmap (MoWCY, 2019). UN WomenWatch calls it the 'National Policy on Women' (1993). The publication date is given as month precision ('1993-09') because no day was found. This is not an official government-hosted copy. The text contains apparent typos and, in section 2.3, a likely missing line ('...when live in remote areas'), kept verbatim. Excerpts avoid that gap.",
+        "language": "en",
+        "retrievedAt": "2026-12-05"
+      },
+      "articles": [
+        {
+          "articleNumber": "Section One, 2.3 (Harmful Customs and Practices)",
+          "articleTitle": "Harmful Customs and Practices",
+          "originalText": "Such harmful customs and practices must be eliminated, for they stand in the way of progress and endanger lives. They should not be allowed to perpetuate. Both men and women have to be made aware of these harmful practices at all available forums, especially in the classroom.",
+          "sourceUrl": "https://faolex.fao.org/docs/pdf/eth239863.pdf",
+          "topics": ["harmful_practices", "women_rights"],
+          "simplifiedExplanation": "The policy says harmful customs and practices against women must be ended because they block progress and put lives at risk. It calls for men and women to be made aware of these practices in every available forum, especially in schools."
+        },
+        {
+          "articleNumber": "Section Two, Objectives of the policy, item 3",
+          "articleTitle": "Objectives of the policy",
+          "originalText": "Eliminating, step by step, prejudices as well as customary and other practices that are based on the idea of male supremacy and enabling women to hold public office and to participate in the decision making process at all levels.",
+          "sourceUrl": "https://faolex.fao.org/docs/pdf/eth239863.pdf",
+          "topics": ["harmful_practices", "equality", "women_rights"],
+          "simplifiedExplanation": "One objective of the policy is to gradually remove prejudices and customs based on the idea that men are superior. Another is to allow women to hold public office and take part in decisions at all levels."
+        },
+        {
+          "articleNumber": "Section Two, Strategies for the implementation of the policy, item 6",
+          "articleTitle": "Strategies for the implementation of the policy",
+          "originalText": "The Government, with cooperation from the peoples of Ethiopia, shall facilitate conditions conductive to the informing and educating of concerned communities about such harmful practices as circumscion and the marriage of young girls before they reach puberty;",
+          "sourceUrl": "https://faolex.fao.org/docs/pdf/eth239863.pdf",
+          "topics": ["harmful_practices", "fgm", "early_marriage"],
+          "simplifiedExplanation": "The government, working with communities, will help inform and educate people about harmful practices such as circumcision (female genital cutting) and marrying girls before puberty."
+        }
+      ],
+      "notFound": []
+    },
+    {
+      "document": {
+        "slug": "national-strategy-action-plan-htp-2013",
+        "title": "National Strategy and Action Plan on Harmful Traditional Practices (HTPs) against Women and Children in Ethiopia",
+        "documentType": "STRATEGY",
+        "proclamationNumber": null,
+        "issuingAuthority": "Ministry of Women, Children and Youth Affairs (MoWCYA), Federal Democratic Republic of Ethiopia",
+        "publicationDate": "2013-06",
+        "sourceUrl": "https://www.girlsnotbrides.org/documents/1049/Fact-sheet-Ethiopia-national-strategy-May-2015.pdf",
+        "sourceNote": "THE STRATEGY DOCUMENT ITSELF WAS NOT ACCESSIBLE; no copy was found online. Metadata comes from two secondary sources. (1) The Girls Not Brides country fact sheet (May 2015) says the strategy and its two-year action plan were 'officially launched in June 2013 under the leadership of Minister of MoWCYA Zenebu Tadesse W-Tsadiq' and developed by a multi-sectoral task force put together by the federal MoWCYA. (2) The reference list of the National Costed Roadmap to End Child Marriage and FGM/C (MoWCY, August 2019; https://www.unicef.org/ethiopia/media/1771/file/National%20Costed%20Roadmap%20for%20ending%20child%20marriage%20and%20FGM_C.pdf) cites it as 'Federal Democratic Republic of Ethiopia, Ministry of Women, Children and Youth (MoWCY) (2013). National Strategy and Action Plan on Harmful Traditional Practices (HTPs) against Women and Children in Ethiopia, June 2013.' The two sources give the ministry's name differently. No verbatim excerpts are included because the document text was not seen.",
+        "language": "en",
+        "retrievedAt": "2026-12-05"
+      },
+      "articles": [],
+      "notFound": [
+        {
+          "articleNumber": "document text",
+          "reason": "No official or full-text copy of the 2013 strategy could be located. Only secondary descriptions were found (Girls Not Brides fact sheet; National Costed Roadmap 2019)."
+        }
+      ]
+    },
+    {
+      "document": {
+        "slug": "women-development-and-change-strategy-2017",
+        "title": "Women Development and Change Strategy",
+        "documentType": "STRATEGY",
+        "proclamationNumber": null,
+        "issuingAuthority": "Ministry of Women's and Children's Affairs, Federal Democratic Republic of Ethiopia (as cited by CDKN)",
+        "publicationDate": "2017",
+        "sourceUrl": "https://cdkn.org/wp-content/uploads/2021/04/Gender-and-Climate-Change-related-documents_Ethiopia.pdf",
+        "sourceNote": "THE DOCUMENT ITSELF WAS NOT ACCESSIBLE. Its existence and metadata are known only from secondary listings. The CDKN annex 'Gender and Climate Change Related Policies, Analyses and Reports in Ethiopia' lists both 'Women Development and Change Package (Amharic), Ministry of Women's and Children's Affairs, 2017 [English version missing]' and 'Women Development and Change Strategy (Amharic), Ministry of Women's and Children's Affairs, 2017 [English version missing]'. The National Costed Roadmap (MoWCY, 2019) refers instead to 'the Ethiopian Women's Development and Change Package 2017'. The exact published title, whether it is a 'Strategy', a 'Package' or both, and the issuing ministry's exact name should be confirmed. The document appears to exist only in Amharic, so 'language' is set to 'am'. No excerpts are included.",
+        "language": "am",
+        "retrievedAt": "2026-12-05"
+      },
+      "articles": [],
+      "notFound": [
+        {
+          "articleNumber": "document text",
+          "reason": "No copy (Amharic or English) could be located. CDKN states that no English version exists ('[English version missing]')."
+        }
+      ]
+    },
+    {
+      "document": {
+        "slug": "national-costed-roadmap-end-child-marriage-fgm-2020-2024",
+        "title": "National Costed Roadmap to End Child Marriage and FGM/C 2020–2024",
+        "documentType": "ROADMAP",
+        "proclamationNumber": null,
+        "issuingAuthority": "Ministry of Women, Children and Youth (MoWCY), Federal Democratic Republic of Ethiopia (UNICEF lists the authors as 'Ministry of Women, Children and Youth and National Alliance to End FGM and ECM')",
+        "publicationDate": "2019-08",
+        "sourceUrl": "https://www.unicef.org/ethiopia/media/1771/file/National%20Costed%20Roadmap%20for%20ending%20child%20marriage%20and%20FGM_C.pdf",
+        "sourceNote": "Full document (103 pages) loaded from UNICEF Ethiopia. Report page: https://www.unicef.org/ethiopia/reports/national-costed-roadmap-ending-child-marriage-and-fgmc. The cover reads 'National Costed Roadmap to End Child Marriage and FGM/C', Ministry of Women, Children and Youth, August 2019, and the running header adds '2020–2024'. PERIOD DISCREPANCY: the roadmap covers 2020–2024, not '2019–2025'. It was published and launched in August 2019 (UNICEF story dated 15 August 2019: https://www.unicef.org/ethiopia/stories/ethiopia-launches-five-year-us-94-million-plan-end-child-marriage-and-fgm) and targets elimination of child marriage and FGM/C by 2025. The '2019–2025' label appears to combine the launch year with the target year. The en dash in the title was rendered by the PDF text extraction as a replacement character and is assumed to be '–'.",
+        "language": "en",
+        "retrievedAt": "2026-12-05"
+      },
+      "articles": [
+        {
+          "articleNumber": "section 1.2",
+          "articleTitle": "Rationale and purpose of the National Roadmap",
+          "originalText": "The National Roadmap applies across all contexts in Ethiopia, including in humanitarian and emergency situations which may exacerbate risks of child marriage and FGM/C for girls, and reduce access to protective services.",
+          "sourceUrl": "https://www.unicef.org/ethiopia/media/1771/file/National%20Costed%20Roadmap%20for%20ending%20child%20marriage%20and%20FGM_C.pdf",
+          "topics": ["early_marriage", "fgm", "harmful_practices"],
+          "simplifiedExplanation": "The roadmap applies everywhere in Ethiopia, including during humanitarian crises and emergencies. Such situations can raise girls' risk of child marriage and FGM/C and make protective services harder to reach."
+        },
+        {
+          "articleNumber": "section 3.1.3",
+          "articleTitle": "National legal and policy framework",
+          "originalText": "Protection from HTPs is also mainstreamed into several sectoral policies and strategies. The Ministry of Health (MoH) recognizes that FGM/C is a violation of human rights and banned medicalization of FGM/C in all public and private medical centres and facilities in January 2017.",
+          "sourceUrl": "https://www.unicef.org/ethiopia/media/1771/file/National%20Costed%20Roadmap%20for%20ending%20child%20marriage%20and%20FGM_C.pdf",
+          "topics": ["fgm", "harmful_practices"],
+          "simplifiedExplanation": "The roadmap notes that protection from harmful traditional practices is built into several sector policies. It states that the Ministry of Health treats FGM/C as a human rights violation and in January 2017 banned health workers from performing it in any public or private health facility."
+        }
+      ],
+      "notFound": []
+    }
+  ],
+  "notFound": [
+    {
+      "title": "National Strategy and Action Plan on Harmful Traditional Practices (2013) - full text",
+      "reason": "The document exists according to secondary sources (metadata recorded above), but no copy of its text could be found, so there are no verbatim excerpts."
+    },
+    {
+      "title": "Women's Development and Change Strategy (2017) - full text",
+      "reason": "Known only from secondary listings (metadata recorded above). It appears to be Amharic-only and no copy was found online. The exact title (Strategy or Package) is unconfirmed."
+    }
+  ]
+}
