@@ -454,6 +454,7 @@
     "allServices": "All services",
     "nearestFirst": "Nearest first",
     "nearestToYou": "Nearest to you",
+    "pressNearMe": "Press “Show centers near me” to see the nearest One-Stop Center, or choose a city.",
     "demoShort": "Entries marked “Demo data” are examples for the pilot, not real services.",
     "directions": "Directions",
     "noCenterCity": "No center listed in {{city}} yet",

@@ -44,6 +44,12 @@ export default function SupportPage() {
   const cityOptions = [...new Set([...MAJOR_CITIES, ...cities.map((c) => c.city)])].sort((a, b) => a.localeCompare(b));
   const setF = (k, v) => setFilters((f) => ({ ...f, [k]: v }));
   const nearest = geo.status === 'granted' && centers?.[0]?.distanceKm != null ? centers[0] : null;
+  // The full list is not shown by default: near-me shows the nearest one or two, a search or city filter shows matches.
+  const filtering = Boolean(filters.city || filters.category || filters.q);
+  const shown = !centers ? [] : nearest
+    ? centers.filter((c) => c !== nearest && c.distanceKm != null).slice(0, 1)
+    : filtering ? centers : [];
+  const idle = !nearest && !filtering;
 
   return (
     <div className="relative">
@@ -69,7 +75,7 @@ export default function SupportPage() {
         <section aria-labelledby="dir-h" className="mt-12">
           <div className="flex flex-wrap items-end justify-between gap-3">
             <h2 id="dir-h" className="text-2xl font-bold">{t('support.directoryTitle')}</h2>
-            {centers && <p className="text-sm text-muted">{t('support.count', { count: centers.length })}</p>}
+            {centers && filtering && <p className="text-sm text-muted">{t('support.count', { count: centers.length })}</p>}
           </div>
 
           {/* Search bar */}
@@ -104,7 +110,11 @@ export default function SupportPage() {
 
           {/* Results */}
           <div className="mt-6">
-            {centers === null ? <Spinner /> : centers.length === 0 ? (
+            {idle ? (
+              <p className="flex items-center justify-center gap-2 rounded-3xl bg-white/70 px-6 py-6 text-center text-sm text-muted ring-1 ring-lilac/70">
+                <Navigation className="h-4 w-4 text-brand" aria-hidden />{t('support.pressNearMe')}
+              </p>
+            ) : centers === null ? <Spinner /> : centers.length === 0 ? (
               <div className="rounded-3xl bg-white p-8 text-center ring-1 ring-lilac/80">
                 <span className="mx-auto grid h-12 w-12 place-items-center rounded-2xl bg-lilac/70"><MapPin className="h-6 w-6 text-brand" aria-hidden /></span>
                 <h3 className="mt-4 text-lg font-bold">{filters.city ? t('support.noCenterCity', { city: filters.city }) : t('common.noResults')}</h3>
@@ -117,9 +127,11 @@ export default function SupportPage() {
             ) : (
               <div className="space-y-4">
                 {nearest && <NearestCard c={nearest} />}
-                <ul className="divide-y divide-lilac/70 overflow-hidden rounded-3xl bg-white ring-1 ring-lilac/80">
-                  {centers.filter((c) => c !== nearest).map((c) => <CenterRow key={c.id} c={c} />)}
-                </ul>
+                {shown.length > 0 && (
+                  <ul className="divide-y divide-lilac/70 overflow-hidden rounded-3xl bg-white ring-1 ring-lilac/80">
+                    {shown.map((c) => <CenterRow key={c.id} c={c} />)}
+                  </ul>
+                )}
               </div>
             )}
           </div>
