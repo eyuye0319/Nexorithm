@@ -1,0 +1,60 @@
+{
+  "document": {
+    "slug": "revised-family-code",
+    "title": "The Revised Family Code",
+    "documentType": "PROCLAMATION",
+    "proclamationNumber": "213/2000",
+    "issuingAuthority": "House of Peoples' Representatives of the Federal Democratic Republic of Ethiopia (signed by Negaso Gidada (Dr.), President of the FDRE); Federal Negarit Gazetta Extra Ordinary Issue No. 1/2000",
+    "publicationDate": "2000-07-04",
+    "sourceUrl": "https://faolex.fao.org/docs/pdf/eth208224.pdf",
+    "sourceNote": "English text of the Federal Negarit Gazetta Extra Ordinary Issue No. 1/2000 (Addis Ababa, 4th Day of July, 2000) as reproduced in FAOLEX (OCR'd PDF). The FAOLEX copy uses '1)' style sub-article numbering, kept as in the source; article heading dashes ('--') were dropped. Cross-checked against the University of Minnesota Human Rights Library copy (https://humanrts.umn.edu/research/family%20code%20(English).pdf), also OCR'd. Wording of Articles 6, 7, 54 and 66 matches between the two copies except: Art. 7(2) FAOLEX reads 'parents or guardian of one of them for serious cause' while the UMN copy reads 'parents or guardian of one of them, for serious cause' (comma). No OCR corrections were needed for these four articles. Note Art. 7(2) says 'Minister of Justice' (Art. 12 of the same source says 'Ministry of Justice'); kept verbatim. The Family Code applies in administrations directly accountable to the Federal Government (per its preamble); regional states have their own family codes.",
+    "language": "en",
+    "retrievedAt": "2026-12-05"
+  },
+  "articles": [
+    {
+      "articleNumber": "6",
+      "articleTitle": "Consent",
+      "originalText": "A valid marriage shall take place only when the spouses have given their free and full consent.",
+      "sourceUrl": "https://faolex.fao.org/docs/pdf/eth208224.pdf",
+      "topics": [
+        "marriage_consent",
+        "forced_marriage"
+      ],
+      "simplifiedExplanation": "A marriage is only valid if both spouses freely and fully agree to it. Without the free and full consent of the spouses, there is no valid marriage."
+    },
+    {
+      "articleNumber": "7",
+      "articleTitle": "Age",
+      "originalText": "1) Neither a man nor a woman who has not attained the full age of eighteen years shall conclude marriage.\n2) Notwithstanding the provisions of Sub-Article (1) of this Article, the Minister of Justice may, on the application of the future spouses, or the parents or guardian of one of them for serious cause, grant dispensation of not more than two years.",
+      "sourceUrl": "https://faolex.fao.org/docs/pdf/eth208224.pdf",
+      "topics": [
+        "early_marriage"
+      ],
+      "simplifiedExplanation": "Neither a man nor a woman may marry before reaching the full age of eighteen. The only exception in this article is that the Minister of Justice may, for a serious reason and on application by the future spouses or a parent or guardian of one of them, allow an exception of no more than two years."
+    },
+    {
+      "articleNumber": "54",
+      "articleTitle": "Determination of Residence",
+      "originalText": "The spouses shall jointly decide their common residence.",
+      "sourceUrl": "https://faolex.fao.org/docs/pdf/eth208224.pdf",
+      "topics": [
+        "family_residence",
+        "equality"
+      ],
+      "simplifiedExplanation": "Husband and wife decide together where they will live as a couple. Neither spouse alone decides the family home."
+    },
+    {
+      "articleNumber": "66",
+      "articleTitle": "Administration of Common Property",
+      "originalText": "1) Common property shall be administered conjointly by the spouses unless there is an agreement which empowers one of them to administer all or part of the common property.\n2) Where one of the spouses is declared incapable, or is deprived of his right of property management or for any other reason is unable to administer the common property, the other spouse shall alone administer such common property.",
+      "sourceUrl": "https://faolex.fao.org/docs/pdf/eth208224.pdf",
+      "topics": [
+        "family_property",
+        "equality"
+      ],
+      "simplifiedExplanation": "Property the spouses own in common is managed by both of them together, unless they have agreed that one of them will manage all or part of it. If one spouse is declared incapable, loses the right to manage property, or for another reason cannot manage the common property, the other spouse manages it alone."
+    }
+  ],
+  "notFound": []
+}
