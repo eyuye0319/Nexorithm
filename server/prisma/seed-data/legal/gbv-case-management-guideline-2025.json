@@ -1,0 +1,58 @@
+{
+  "document": {
+    "slug": "national-gbv-case-management-guideline-2025",
+    "title": "National GBV Case Management Guideline",
+    "documentType": "GUIDELINE",
+    "proclamationNumber": null,
+    "issuingAuthority": "Ministry of Women and Social Affairs (MoWSA), Federal Democratic Republic of Ethiopia; developed in collaboration with UNFPA, NCA and EngenderHealth (per the UNFPA Ethiopia announcement)",
+    "publicationDate": "2025-09-23",
+    "sourceUrl": "https://ethiopia.unfpa.org/en/news/ethiopia-launches-national-gbv-case-management-guideline-strengthen-survivor-centered-care",
+    "sourceNote": "THE GUIDELINE TEXT ITSELF WAS NOT ACCESSIBLE. All 'articles' below are verbatim quotes from the official UNFPA Ethiopia news release (posted 24 September 2025; dateline 'Sululta, Ethiopia - September 23, 2025'), not from the guideline. Launch date verified: the release states the guideline was launched on September 23, 2025 at the Africa Leadership Excellence Academy in Sululta. 'publicationDate' records this launch date; the guideline's own publication date was not seen. The Ethiopia GBV AoR / Working Group page on ReliefWeb Response (https://response.reliefweb.int/ethiopia/gender-based-violence-aor) links a file titled 'National Gender Based Violence Case Management Guidelines 2025' to a personal OneDrive share (https://1drv.ms/b/c/20a89caf0dee89da/IQDbS5kNc2IxTZ9oCjcG2P6gAebSk7pA1Q_ZpoOB0EuDoH0?e=x19w3q), which could not be downloaded without signing in. A Scribd upload ('Final GBV CM Guideline September 2025') exists but is unofficial and was not used. The exact title as printed on the guideline (e.g. 'Guideline' vs 'Guidelines') could not be confirmed.",
+    "language": "en",
+    "retrievedAt": "2026-12-05"
+  },
+  "articles": [
+    {
+      "articleNumber": "announcement",
+      "articleTitle": "UNFPA Ethiopia news release - launch",
+      "originalText": "Sululta, Ethiopia – September 23, 2025 – Ethiopia has taken a historic step in the fight against gender-based violence (GBV) with the official launch of its first National GBV Case Management Guideline. The landmark document, developed by the Ministry of Women and Social Affairs (MoWSA) in collaboration with UNFPA, NCA, and EngenderHealth, was unveiled at a high-level ceremony held at the Africa Leadership Excellence Academy in Sululta.",
+      "sourceUrl": "https://ethiopia.unfpa.org/en/news/ethiopia-launches-national-gbv-case-management-guideline-strengthen-survivor-centered-care",
+      "topics": ["case_management"],
+      "simplifiedExplanation": "On 23 September 2025 Ethiopia launched its first National GBV Case Management Guideline at a ceremony in Sululta. The Ministry of Women and Social Affairs developed it with UNFPA, NCA and EngenderHealth. This text comes from a UNFPA news release, not from the guideline itself."
+    },
+    {
+      "articleNumber": "announcement",
+      "articleTitle": "UNFPA Ethiopia news release - purpose of the Guideline",
+      "originalText": "The Guideline establishes a standardized, survivor-centered case management and referral system to ensure that women and girls affected by GBV receive timely, ethical, and high-quality support across all sectors. It reflects Ethiopia’s renewed commitment to protecting the rights and dignity of survivors through coordinated and compassionate services.",
+      "sourceUrl": "https://ethiopia.unfpa.org/en/news/ethiopia-launches-national-gbv-case-management-guideline-strengthen-survivor-centered-care",
+      "topics": ["case_management", "referral", "victim_protection"],
+      "simplifiedExplanation": "According to UNFPA's announcement, the guideline sets up one standard, survivor-centred system for case management and referral. Its aim is that women and girls affected by GBV get timely, ethical and good-quality help from every sector, through coordinated services that protect their rights and dignity."
+    },
+    {
+      "articleNumber": "announcement",
+      "articleTitle": "UNFPA Ethiopia news release - remarks of the State Minister",
+      "originalText": "Speaking at the ceremony, H.E. W/ro Hikma Hayredin, State Minister of Women and Social Affairs, highlighted the government’s recognition of GBV as a pressing national crisis rooted in harmful social norms and inequalities. She emphasized that the new Guideline addresses a critical gap by ensuring survivors have access to coordinated, confidential, and quality care.",
+      "sourceUrl": "https://ethiopia.unfpa.org/en/news/ethiopia-launches-national-gbv-case-management-guideline-strengthen-survivor-centered-care",
+      "topics": ["case_management", "confidentiality"],
+      "simplifiedExplanation": "The State Minister of Women and Social Affairs said the government sees GBV as a pressing national crisis. As reported by UNFPA, she said the guideline is meant to give survivors access to coordinated, confidential and quality care."
+    },
+    {
+      "articleNumber": "announcement",
+      "articleTitle": "UNFPA Ethiopia news release - partner commitments",
+      "originalText": "Partners, including EngenderHealth, reiterated their support in expanding access to services, strengthening accountability, and addressing the specific needs of vulnerable groups such as adolescent girls and male survivors.",
+      "sourceUrl": "https://ethiopia.unfpa.org/en/news/ethiopia-launches-national-gbv-case-management-guideline-strengthen-survivor-centered-care",
+      "topics": ["case_management"],
+      "simplifiedExplanation": "According to UNFPA's release, partners such as EngenderHealth committed to widening access to services and strengthening accountability. They also committed to meeting the needs of groups such as adolescent girls and male survivors."
+    }
+  ],
+  "notFound": [
+    {
+      "articleNumber": "guideline text (survivor-centred approach, confidentiality, informed consent, coordinated referral, quality of care sections)",
+      "reason": "The guideline document could not be loaded from an official source. The only link found (on the ReliefWeb Response Ethiopia GBV AoR page) points to a personal OneDrive share that requires sign-in. No MoWSA or UNFPA-hosted PDF was found. No passages from the guideline itself were extracted, and section or page numbers could not be determined."
+    },
+    {
+      "articleNumber": "informed consent",
+      "reason": "The UNFPA announcement does not mention informed consent. No verifiable text on informed consent was found."
+    }
+  ]
+}
