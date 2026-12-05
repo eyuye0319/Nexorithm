@@ -64,6 +64,28 @@ async function main() {
     }
   }
 
+  // The demo center stays for the fictional demo accounts but is hidden from the public directory.
+  await prisma.supportCenter.update({ where: { id: center.id }, data: { isActive: false } });
+
+  // ─── Publicly reported GBV One-Stop Centers (PENDING VERIFICATION, no phone numbers) ───
+  const oneStop = JSON.parse(fs.readFileSync(path.join(here, 'seed-data', 'onestop-centers.json'), 'utf8'));
+  for (const c of oneStop.centers) {
+    if (await prisma.supportCenter.findFirst({ where: { name: c.name } })) continue;
+    await prisma.supportCenter.create({
+      data: {
+        name: c.name, city: c.city, region: c.region,
+        address: null, phone: null, email: null, hours: null,
+        latitude: c.latitude, longitude: c.longitude,
+        isVerified: false, isDemo: false,
+        verificationNote: `Publicly reported One-Stop Center (source: ${c.source}). Details not yet confirmed with the facility.`,
+        services: { create: [
+          { category: 'ONE_STOP', name: 'GBV One-Stop Center', description: 'Publicly reported to support survivors of gender-based violence. Services and hours to be confirmed with the facility.', isDemo: false, isVerified: false, availability: 'To be verified' },
+          { category: 'HEALTHCARE', name: 'Hospital medical care', description: 'Hospital-based medical care. Details to be confirmed with the facility.', isDemo: false, isVerified: false, availability: 'To be verified' },
+        ] },
+      },
+    });
+  }
+
   // National emergency short codes: widely published, but NOT yet verified by Kelela administrators.
   const emergencyNumbers = [
     ['Police emergency line (national)', '991'],
