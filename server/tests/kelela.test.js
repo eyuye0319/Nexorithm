@@ -219,8 +219,8 @@ describe('Kelela — platform guidance (tests 12–15)', () => {
       const r = await chat({ message: q });
       assert.equal(r.body.intent, 'reporting');
       const sys = lastSystem();
-      assert.ok(sys.includes('Reporting (/report), in 4 steps'));
-      assert.ok(sys.includes('"Online harassment" or "Physical harassment"'));
+      assert.ok(sys.includes('Reporting (/report), one short page'));
+      assert.ok(sys.includes('Choose "Physical" or "Online"'));
       assert.ok(sys.includes('Track my report" (/track)'));
     });
   }
@@ -229,7 +229,7 @@ describe('Kelela — platform guidance (tests 12–15)', () => {
     __setProviderForTests(fake());
     const r = await chat({ message: 'How does emergency assistance work?' });
     assert.equal(r.body.emergency, false);
-    assert.ok(lastSystem().includes('NOT an emergency dispatch service'));
+    assert.ok(lastSystem().includes('it does not itself send police or an ambulance'));
   });
 });
 
