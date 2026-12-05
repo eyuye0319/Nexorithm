@@ -30,15 +30,15 @@ export default function AdminOverview() {
           <h2 className="mb-4 font-bold">{t('admin.deptPerformance')}</h2>
           <div className="table-wrap">
             <table className="w-full text-sm">
-              <thead className="text-left text-muted"><tr><th className="py-2">{t('admin.byDepartment')}</th><th>{t('admin.assigned')}</th><th>{t('admin.active')}</th><th>{t('admin.completed')}</th><th>{t('admin.avgDays')}</th></tr></thead>
+              <thead className="text-left text-xs font-semibold uppercase tracking-wide text-muted"><tr className="border-b border-lilac/70"><th className="py-2 pr-4">{t('admin.byDepartment')}</th><th className="px-3 py-2 text-center">{t('admin.assigned')}</th><th className="px-3 py-2 text-center">{t('admin.active')}</th><th className="px-3 py-2 text-center">{t('admin.completed')}</th><th className="px-3 py-2 text-center">{t('admin.avgDays')}</th></tr></thead>
               <tbody className="divide-y divide-lilac">
                 {['LEGAL', 'HEALTHCARE', 'PSYCHOLOGICAL'].map((d) => {
                   const x = s.departments[d] || {};
                   const pct = x.total ? Math.round((x.completed / x.total) * 100) : 0;
                   return (
                     <tr key={d}>
-                      <td className="py-2.5 font-medium">{t(`departments.${d}`)}<div className="mt-1 h-1.5 w-28 rounded-full bg-lilac"><div className="h-1.5 rounded-full bg-success" style={{ width: `${pct}%` }} /></div></td>
-                      <td>{x.total ?? 0}</td><td>{x.active ?? 0}</td><td>{x.completed ?? 0}</td><td>{x.avgDaysToComplete ?? '—'}</td>
+                      <td className="py-2.5 pr-4 font-medium">{t(`departments.${d}`)}<div className="mt-1 h-1.5 w-28 rounded-full bg-lilac"><div className="h-1.5 rounded-full bg-success" style={{ width: `${pct}%` }} /></div></td>
+                      <td className="px-3 text-center tabular-nums">{x.total ?? 0}</td><td className="px-3 text-center tabular-nums">{x.active ?? 0}</td><td className="px-3 text-center tabular-nums">{x.completed ?? 0}</td><td className="px-3 text-center tabular-nums">{x.avgDaysToComplete ?? '—'}</td>
                     </tr>
                   );
                 })}
