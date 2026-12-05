@@ -1,0 +1,713 @@
+// SafeHer database schema — PostgreSQL (Neon in production).
+// Sensitive-data boundaries:
+//   * Survivor identity / contact details live in `incident_contacts`, never in the incident row.
+//   * Legal, healthcare and psychological notes live in three separate tables, each readable
+//     only by its own department (enforced in src/services/access.js on every query).
+//   * Evidence files are encrypted on disk; the DB only stores metadata + crypto parameters.
+//   * audit_logs is append-only (a trigger in the init migration rejects UPDATE/DELETE).
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_DATABASE_URL")
+}
+
+// ───────────────────────────── Enums ─────────────────────────────
+
+enum Role {
+  SURVIVOR
+  SUPER_ADMIN
+  LEGAL_ADMIN
+  MEDICAL_ADMIN
+  PSYCH_ADMIN
+}
+
+enum AccountStatus {
+  ACTIVE
+  SUSPENDED
+  DEACTIVATED
+}
+
+enum Language {
+  en
+  am
+  om
+  ti
+}
+
+enum Department {
+  LEGAL
+  HEALTHCARE
+  PSYCHOLOGICAL
+}
+
+enum IncidentType {
+  ONLINE
+  PHYSICAL
+}
+
+enum IncidentStatus {
+  SUBMITTED
+  RECEIVED
+  UNDER_REVIEW
+  IN_PROGRESS
+  CLOSED
+}
+
+enum AssignmentStatus {
+  REQUESTED
+  UNDER_REVIEW
+  ASSIGNED
+  IN_PROGRESS
+  COMPLETED
+}
+
+enum EmergencyStatus {
+  SUBMITTED
+  RECEIVED
+  UNDER_REVIEW
+  ASSIGNED
+  IN_PROGRESS
+  COMPLETED
+  CANCELLED
+}
+
+enum ServiceCategory {
+  LEGAL
+  HEALTHCARE
+  PSYCHOLOGICAL
+  PROTECTION
+  SHELTER
+  EMERGENCY
+  ONE_STOP
+}
+
+enum ConversationType {
+  SURVIVOR_SUPPORT // survivor <-> Super Admin (per incident)
+  DEPARTMENT // department admin <-> Super Admin (per assignment)
+}
+
+/// Editorial state of official knowledge (legal texts, resources, health/platform knowledge).
+/// Only APPROVED content is presented by Kelela as official.
+enum ReviewStatus {
+  PENDING_REVIEW
+  APPROVED
+  REJECTED
+  ARCHIVED
+}
+
+enum PrivacyIncidentStatus {
+  OPEN
+  INVESTIGATING
+  RESOLVED
+  DISMISSED
+}
+
+// ───────────────────────────── Identity ─────────────────────────────
+
+model User {
+  id                String        @id @default(uuid()) @db.Uuid
+  email             String        @unique
+  passwordHash      String        @map("password_hash")
+  role              Role
+  status            AccountStatus @default(ACTIVE)
+  preferredLanguage Language      @default(en) @map("preferred_language")
+  failedLoginCount  Int           @default(0) @map("failed_login_count")
+  lockedUntil       DateTime?     @map("locked_until")
+  lastLoginAt       DateTime?     @map("last_login_at")
+  createdAt         DateTime      @default(now()) @map("created_at")
+  updatedAt         DateTime      @updatedAt @map("updated_at")
+
+  survivorProfile SurvivorProfile?
+  adminProfile    AdministratorProfile? @relation("AdminProfileUser")
+  createdAdmins   AdministratorProfile[] @relation("AdminCreatedBy")
+  sessions        Session[]
+  loginChallenges LoginChallenge[]
+  resetTokens     PasswordResetToken[]
+  incidents       Incident[]
+  notifications   Notification[]
+  emergencies     EmergencyRequest[]
+  aiConversations AiConversation[]
+
+  @@index([role, status])
+  @@map("users")
+}
+
+model SurvivorProfile {
+  userId           String    @id @map("user_id") @db.Uuid
+  displayName      String?   @map("display_name")
+  phone            String?
+  termsAcceptedAt  DateTime  @map("terms_accepted_at")
+  privacyVersion   String    @map("privacy_version")
+  createdAt        DateTime  @default(now()) @map("created_at")
+  user             User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("survivor_profiles")
+}
+
+model AdministratorProfile {
+  userId          String         @id @map("user_id") @db.Uuid
+  fullName        String         @map("full_name")
+  department      Department?    // null for SUPER_ADMIN (coordination)
+  title           String?
+  supportCenterId String?        @map("support_center_id") @db.Uuid
+  createdById     String?        @map("created_by_id") @db.Uuid
+  createdAt       DateTime       @default(now()) @map("created_at")
+
+  user          User           @relation("AdminProfileUser", fields: [userId], references: [id], onDelete: Cascade)
+  createdBy     User?          @relation("AdminCreatedBy", fields: [createdById], references: [id])
+  supportCenter SupportCenter? @relation(fields: [supportCenterId], references: [id])
+
+  @@index([department])
+  @@map("administrator_profiles")
+}
+
+model Session {
+  id        String    @id @default(uuid()) @db.Uuid
+  userId    String    @map("user_id") @db.Uuid
+  userAgent String?   @map("user_agent")
+  createdAt DateTime  @default(now()) @map("created_at")
+  expiresAt DateTime  @map("expires_at")
+  revokedAt DateTime? @map("revoked_at")
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("sessions")
+}
+
+/// Second-factor challenge: an 8-character code delivered by email. Only an HMAC of the code is stored.
+model LoginChallenge {
+  id         String    @id @default(uuid()) @db.Uuid
+  userId     String    @map("user_id") @db.Uuid
+  codeHash   String    @map("code_hash")
+  attempts   Int       @default(0)
+  expiresAt  DateTime  @map("expires_at")
+  consumedAt DateTime? @map("consumed_at")
+  createdAt  DateTime  @default(now()) @map("created_at")
+  user       User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("login_challenges")
+}
+
+model PasswordResetToken {
+  id        String    @id @default(uuid()) @db.Uuid
+  userId    String    @map("user_id") @db.Uuid
+  tokenHash String    @unique @map("token_hash")
+  expiresAt DateTime  @map("expires_at")
+  usedAt    DateTime? @map("used_at")
+  createdAt DateTime  @default(now()) @map("created_at")
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("password_reset_tokens")
+}
+
+// ───────────────────────────── Support directory ─────────────────────────────
+
+model SupportCenter {
+  id         String   @id @default(uuid()) @db.Uuid
+  name       String
+  city       String
+  region     String
+  address    String?
+  phone      String?
+  email      String?
+  hours      String?
+  latitude   Float?
+  longitude  Float?
+  isVerified Boolean  @default(false) @map("is_verified")
+  isDemo     Boolean  @default(true) @map("is_demo")
+  isActive   Boolean  @default(true) @map("is_active")
+  /// When a Super Admin last confirmed these details with the center itself.
+  lastVerifiedAt   DateTime? @map("last_verified_at")
+  verificationNote String?   @map("verification_note")
+  createdAt  DateTime @default(now()) @map("created_at")
+  updatedAt  DateTime @updatedAt @map("updated_at")
+
+  services  SupportService[]
+  admins    AdministratorProfile[]
+  incidents Incident[]
+
+  @@index([city])
+  @@map("support_centers")
+}
+
+model SupportService {
+  id           String          @id @default(uuid()) @db.Uuid
+  centerId     String?         @map("center_id") @db.Uuid
+  category     ServiceCategory
+  name         String
+  description  String
+  phone        String?
+  availability String?
+  isVerified   Boolean         @default(false) @map("is_verified")
+  isDemo       Boolean         @default(true) @map("is_demo")
+  isActive     Boolean         @default(true) @map("is_active")
+  createdAt    DateTime        @default(now()) @map("created_at")
+  updatedAt    DateTime        @updatedAt @map("updated_at")
+  center       SupportCenter?  @relation(fields: [centerId], references: [id], onDelete: SetNull)
+
+  @@index([category])
+  @@map("support_services")
+}
+
+/// Curated knowledge used for retrieval-augmented chatbot answers. This one table serves as the
+/// brief's `health_knowledge` (topic = healthcare, reviewed by Healthcare admins), psychological
+/// information (topic = psychological, Psych admins) and platform/reporting documentation
+/// (other topics, Super Admin). `isVerified` mirrors reviewStatus == APPROVED.
+model KnowledgeArticle {
+  id           String       @id @default(uuid()) @db.Uuid
+  topic        String // e.g. gbv_basics, reporting, legal, healthcare, psychological, safety, online_safety, emergency, app_help
+  language     Language
+  title        String
+  content      String
+  keywords     String[]
+  isVerified   Boolean      @default(true) @map("is_verified")
+  reviewStatus ReviewStatus @default(APPROVED) @map("review_status")
+  reviewedById String?      @map("reviewed_by_id") @db.Uuid
+  reviewedAt   DateTime?    @map("reviewed_at")
+  reviewNote   String?      @map("review_note")
+  source       String?
+  updatedById  String?      @map("updated_by_id") @db.Uuid
+  createdAt    DateTime     @default(now()) @map("created_at")
+  updatedAt    DateTime     @updatedAt @map("updated_at")
+
+  @@index([topic, language])
+  @@index([reviewStatus])
+  @@map("knowledge_articles")
+}
+
+// ───────────────────────────── Kelela official knowledge ─────────────────────────────
+
+/// A legal or policy source (constitution, proclamation, guideline, policy). Imported as
+/// PENDING_REVIEW; a Legal admin approves it before Kelela may cite it as official.
+model LegalDocument {
+  id                 String       @id @default(uuid()) @db.Uuid
+  slug               String       @unique
+  title              String
+  documentType       String       @map("document_type") // CONSTITUTION | PROCLAMATION | GUIDELINE | POLICY | STRATEGY | ROADMAP
+  proclamationNumber String?      @map("proclamation_number")
+  issuingAuthority   String?      @map("issuing_authority")
+  publicationDate    DateTime?    @map("publication_date") @db.Date
+  sourceUrl          String?      @map("source_url")
+  sourceNote         String?      @map("source_note")
+  language           Language     @default(en)
+  reviewStatus       ReviewStatus @default(PENDING_REVIEW) @map("review_status")
+  reviewedById       String?      @map("reviewed_by_id") @db.Uuid
+  reviewedAt         DateTime?    @map("reviewed_at")
+  reviewNote         String?      @map("review_note")
+  createdAt          DateTime     @default(now()) @map("created_at")
+  updatedAt          DateTime     @updatedAt @map("updated_at")
+
+  articles LegalArticle[]
+
+  @@index([reviewStatus])
+  @@map("legal_documents")
+}
+
+/// One article/section of a legal document. Full-text search uses a GIN expression index created
+/// in the migration (see services/ai/legalRetrieval.js). An `embedding vector(...)` column can be
+/// added later for pgvector retrieval without changing this model's other fields.
+model LegalArticle {
+  id                    String       @id @default(uuid()) @db.Uuid
+  documentId            String       @map("document_id") @db.Uuid
+  articleNumber         String       @map("article_number")
+  articleTitle          String?      @map("article_title")
+  originalText          String       @map("original_text")
+  simplifiedExplanation String?      @map("simplified_explanation")
+  topics                String[]
+  language              Language     @default(en)
+  sourceUrl             String?      @map("source_url")
+  reviewStatus          ReviewStatus @default(PENDING_REVIEW) @map("review_status")
+  reviewedById          String?      @map("reviewed_by_id") @db.Uuid
+  reviewedAt            DateTime?    @map("reviewed_at")
+  reviewNote            String?      @map("review_note")
+  createdAt             DateTime     @default(now()) @map("created_at")
+  updatedAt             DateTime     @updatedAt @map("updated_at")
+
+  document LegalDocument @relation(fields: [documentId], references: [id], onDelete: Cascade)
+
+  @@unique([documentId, articleNumber, language])
+  @@index([reviewStatus])
+  @@map("legal_articles")
+}
+
+/// Educational books and guides Kelela may suggest. Reviewed by Psychological admins.
+model PsychologicalResource {
+  id                   String       @id @default(uuid()) @db.Uuid
+  title                String
+  author               String
+  description          String
+  resourceType         String       @map("resource_type") // BOOK | WORKBOOK | GUIDE | HANDBOOK
+  topic                String // trauma_understanding | self_help | stress_management | clinical_care
+  suitableAudience     String       @map("suitable_audience") // survivors | health_workers | general
+  language             Language     @default(en)
+  publisher            String?
+  publicationYear      Int?         @map("publication_year")
+  sourceUrl            String?      @map("source_url")
+  accessUrl            String?      @map("access_url")
+  contentWarning       String?      @map("content_warning")
+  officialTranslations String[]     @map("official_translations")
+  reviewStatus         ReviewStatus @default(PENDING_REVIEW) @map("review_status")
+  reviewedById         String?      @map("reviewed_by_id") @db.Uuid
+  reviewedAt           DateTime?    @map("reviewed_at")
+  reviewNote           String?      @map("review_note")
+  createdAt            DateTime     @default(now()) @map("created_at")
+  updatedAt            DateTime     @updatedAt @map("updated_at")
+
+  @@unique([title, language])
+  @@index([reviewStatus, topic])
+  @@map("psychological_resources")
+}
+
+// ───────────────────────────── Reporting ─────────────────────────────
+
+model Incident {
+  id                 String         @id @default(uuid()) @db.Uuid
+  referenceNumber    String         @unique @map("reference_number")
+  /// HMAC of the private tracking code given to (possibly anonymous) reporters.
+  trackingCodeHash   String         @map("tracking_code_hash")
+  type               IncidentType
+  category           String
+  platform           String?
+  incidentDate       DateTime       @map("incident_date") @db.Date
+  incidentTime       String?        @map("incident_time")
+  locationText       String?        @map("location_text")
+  description        String
+  isAnonymous        Boolean        @default(true) @map("is_anonymous")
+  reporterId         String?        @map("reporter_id") @db.Uuid
+  preferredCenterId  String?        @map("preferred_center_id") @db.Uuid
+  needsLegal         Boolean        @default(false) @map("needs_legal")
+  needsHealthcare    Boolean        @default(false) @map("needs_healthcare")
+  needsPsychological Boolean        @default(false) @map("needs_psychological")
+  needsProtection    Boolean        @default(false) @map("needs_protection")
+  status             IncidentStatus @default(SUBMITTED)
+  language           Language       @default(en)
+  createdAt          DateTime       @default(now()) @map("created_at")
+  updatedAt          DateTime       @updatedAt @map("updated_at")
+  closedAt           DateTime?      @map("closed_at")
+
+  reporter        User?             @relation(fields: [reporterId], references: [id], onDelete: SetNull)
+  preferredCenter SupportCenter?    @relation(fields: [preferredCenterId], references: [id])
+  contact         IncidentContact?
+  sharedLocation  IncidentLocation?
+  consent         SurvivorConsent?
+  evidence        IncidentEvidence[]
+  assignments     CaseAssignment[]
+  conversations   Conversation[]
+  notifications   Notification[]
+  emergencies     EmergencyRequest[]
+
+  @@index([status, createdAt])
+  @@index([reporterId])
+  @@map("incidents")
+}
+
+/// Optional identity/contact info, visible only to the Super Admin (coordination) and the survivor.
+model IncidentContact {
+  incidentId    String   @id @map("incident_id") @db.Uuid
+  name          String?
+  contactMethod String?  @map("contact_method") // email | phone | in_app | none
+  contactValue  String?  @map("contact_value")
+  safeToContact Boolean  @default(true) @map("safe_to_contact")
+  createdAt     DateTime @default(now()) @map("created_at")
+  incident      Incident @relation(fields: [incidentId], references: [id], onDelete: Cascade)
+
+  @@map("incident_contacts")
+}
+
+/// Location voluntarily shared at submission time (one-off; never continuous tracking).
+model IncidentLocation {
+  incidentId String   @id @map("incident_id") @db.Uuid
+  latitude   Float
+  longitude  Float
+  accuracyM  Float?   @map("accuracy_m")
+  sharedAt   DateTime @default(now()) @map("shared_at")
+  incident   Incident @relation(fields: [incidentId], references: [id], onDelete: Cascade)
+
+  @@map("incident_locations")
+}
+
+model SurvivorConsent {
+  id                     String   @id @default(uuid()) @db.Uuid
+  incidentId             String   @unique @map("incident_id") @db.Uuid
+  consentToProcess       Boolean  @map("consent_to_process")
+  consentShareLegal      Boolean  @default(false) @map("consent_share_legal")
+  consentShareHealthcare Boolean  @default(false) @map("consent_share_healthcare")
+  consentSharePsych      Boolean  @default(false) @map("consent_share_psych")
+  consentContact         Boolean  @default(false) @map("consent_contact")
+  consentLocation        Boolean  @default(false) @map("consent_location")
+  policyVersion          String   @map("policy_version")
+  acceptedAt             DateTime @default(now()) @map("accepted_at")
+  incident               Incident @relation(fields: [incidentId], references: [id], onDelete: Cascade)
+
+  @@map("survivor_consents")
+}
+
+model IncidentEvidence {
+  id           String   @id @default(uuid()) @db.Uuid
+  incidentId   String   @map("incident_id") @db.Uuid
+  originalName String   @map("original_name")
+  mimeType     String   @map("mime_type")
+  sizeBytes    Int      @map("size_bytes")
+  storageKey   String   @unique @map("storage_key")
+  iv           String
+  authTag      String   @map("auth_tag")
+  sha256       String
+  createdAt    DateTime @default(now()) @map("created_at")
+  incident     Incident @relation(fields: [incidentId], references: [id], onDelete: Cascade)
+
+  @@index([incidentId])
+  @@map("incident_evidence")
+}
+
+// ───────────────────────────── Case management ─────────────────────────────
+
+model CaseAssignment {
+  id                String           @id @default(uuid()) @db.Uuid
+  incidentId        String           @map("incident_id") @db.Uuid
+  department        Department
+  assignedAdminId   String?          @map("assigned_admin_id") @db.Uuid
+  assignedById      String           @map("assigned_by_id") @db.Uuid
+  status            AssignmentStatus @default(ASSIGNED)
+  /// Need-to-know summary written by the Super Admin for this department.
+  sharedSummary     String           @map("shared_summary")
+  evidenceAccess    Boolean          @default(false) @map("evidence_access")
+  evidencePurpose   String?          @map("evidence_purpose")
+  createdAt         DateTime         @default(now()) @map("created_at")
+  updatedAt         DateTime         @updatedAt @map("updated_at")
+  completedAt       DateTime?        @map("completed_at")
+
+  incident          Incident                   @relation(fields: [incidentId], references: [id], onDelete: Cascade)
+  legalNotes        LegalCaseNote[]
+  healthcareNotes   HealthcareCaseNote[]
+  psychNotes        PsychologicalCaseNote[]
+  conversations     Conversation[]
+
+  @@unique([incidentId, department])
+  @@index([assignedAdminId, status])
+  @@map("case_assignments")
+}
+
+model LegalCaseNote {
+  id           String         @id @default(uuid()) @db.Uuid
+  assignmentId String         @map("assignment_id") @db.Uuid
+  authorId     String         @map("author_id") @db.Uuid
+  content      String
+  createdAt    DateTime       @default(now()) @map("created_at")
+  assignment   CaseAssignment @relation(fields: [assignmentId], references: [id], onDelete: Cascade)
+
+  @@index([assignmentId])
+  @@map("legal_case_details")
+}
+
+model HealthcareCaseNote {
+  id           String         @id @default(uuid()) @db.Uuid
+  assignmentId String         @map("assignment_id") @db.Uuid
+  authorId     String         @map("author_id") @db.Uuid
+  content      String
+  createdAt    DateTime       @default(now()) @map("created_at")
+  assignment   CaseAssignment @relation(fields: [assignmentId], references: [id], onDelete: Cascade)
+
+  @@index([assignmentId])
+  @@map("healthcare_case_details")
+}
+
+model PsychologicalCaseNote {
+  id           String         @id @default(uuid()) @db.Uuid
+  assignmentId String         @map("assignment_id") @db.Uuid
+  authorId     String         @map("author_id") @db.Uuid
+  content      String
+  createdAt    DateTime       @default(now()) @map("created_at")
+  assignment   CaseAssignment @relation(fields: [assignmentId], references: [id], onDelete: Cascade)
+
+  @@index([assignmentId])
+  @@map("psychological_case_details")
+}
+
+/// Status timeline for incidents, assignments and emergencies (visible to survivor without internal notes).
+model StatusEvent {
+  id         String   @id @default(uuid()) @db.Uuid
+  entityType String   @map("entity_type") // incident | assignment | emergency
+  entityId   String   @map("entity_id") @db.Uuid
+  incidentId String?  @map("incident_id") @db.Uuid
+  fromStatus String?  @map("from_status")
+  toStatus   String   @map("to_status")
+  actorId    String?  @map("actor_id") @db.Uuid
+  createdAt  DateTime @default(now()) @map("created_at")
+
+  @@index([entityType, entityId])
+  @@index([incidentId])
+  @@map("status_events")
+}
+
+// ───────────────────────────── Emergency ─────────────────────────────
+
+model EmergencyRequest {
+  id               String          @id @default(uuid()) @db.Uuid
+  referenceNumber  String          @unique @map("reference_number")
+  trackingCodeHash String          @map("tracking_code_hash")
+  userId           String?         @map("user_id") @db.Uuid
+  incidentId       String?         @map("incident_id") @db.Uuid
+  assistanceType   String          @map("assistance_type") // safety | medical | legal | psychological | other
+  message          String?
+  contactMethod    String?         @map("contact_method")
+  contactValue     String?         @map("contact_value")
+  latitude         Float?
+  longitude        Float?
+  accuracyM        Float?          @map("accuracy_m")
+  locationSharedAt DateTime?       @map("location_shared_at")
+  status           EmergencyStatus @default(SUBMITTED)
+  assignedTeam     String?         @map("assigned_team")
+  assignedById     String?         @map("assigned_by_id") @db.Uuid
+  coordinatorNote  String?         @map("coordinator_note") // internal, never shown to survivor
+  survivorUpdate   String?         @map("survivor_update") // message the survivor can see
+  createdAt        DateTime        @default(now()) @map("created_at")
+  updatedAt        DateTime        @updatedAt @map("updated_at")
+
+  user     User?     @relation(fields: [userId], references: [id], onDelete: SetNull)
+  incident Incident? @relation(fields: [incidentId], references: [id], onDelete: SetNull)
+
+  @@index([status, createdAt])
+  @@map("emergency_requests")
+}
+
+// ───────────────────────────── Messaging & notifications ─────────────────────────────
+
+model Conversation {
+  id           String           @id @default(uuid()) @db.Uuid
+  type         ConversationType
+  incidentId   String           @map("incident_id") @db.Uuid
+  assignmentId String?          @map("assignment_id") @db.Uuid
+  createdAt    DateTime         @default(now()) @map("created_at")
+
+  incident   Incident        @relation(fields: [incidentId], references: [id], onDelete: Cascade)
+  assignment CaseAssignment? @relation(fields: [assignmentId], references: [id], onDelete: Cascade)
+  messages   Message[]
+
+  @@unique([type, incidentId, assignmentId])
+  @@map("conversations")
+}
+
+model Message {
+  id             String       @id @default(uuid()) @db.Uuid
+  conversationId String       @map("conversation_id") @db.Uuid
+  senderId       String?      @map("sender_id") @db.Uuid // null for anonymous survivor (tracking-code auth)
+  senderRole     Role         @map("sender_role")
+  body           String
+  isInfoRequest  Boolean      @default(false) @map("is_info_request")
+  createdAt      DateTime     @default(now()) @map("created_at")
+  readAt         DateTime?    @map("read_at")
+  conversation   Conversation @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+
+  @@index([conversationId, createdAt])
+  @@map("messages")
+}
+
+/// Notifications carry a type key + non-sensitive params; text is translated on the client.
+model Notification {
+  id         String    @id @default(uuid()) @db.Uuid
+  userId     String?   @map("user_id") @db.Uuid
+  /// For anonymous reporters: notifications attached to the incident, read via tracking code.
+  incidentId String?   @map("incident_id") @db.Uuid
+  audience   String    @default("user") // user | super_admins
+  type       String
+  params     Json      @default("{}")
+  link       String?
+  readAt     DateTime? @map("read_at")
+  createdAt  DateTime  @default(now()) @map("created_at")
+
+  user     User?     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  incident Incident? @relation(fields: [incidentId], references: [id], onDelete: Cascade)
+
+  @@index([userId, readAt])
+  @@index([incidentId])
+  @@index([audience, createdAt])
+  @@map("notifications")
+}
+
+// ───────────────────────────── Accountability ─────────────────────────────
+
+model AuditLog {
+  id         String   @id @default(uuid()) @db.Uuid
+  actorId    String?  @map("actor_id") @db.Uuid
+  actorRole  String?  @map("actor_role")
+  action     String
+  entityType String?  @map("entity_type")
+  entityId   String?  @map("entity_id")
+  success    Boolean  @default(true)
+  context    Json     @default("{}")
+  ip         String?
+  userAgent  String?  @map("user_agent")
+  createdAt  DateTime @default(now()) @map("created_at")
+
+  @@index([actorId, createdAt])
+  @@index([action, createdAt])
+  @@index([entityType, entityId])
+  @@map("audit_logs")
+}
+
+model PrivacyIncident {
+  id             String                @id @default(uuid()) @db.Uuid
+  reportedById   String                @map("reported_by_id") @db.Uuid
+  subjectAdminId String?               @map("subject_admin_id") @db.Uuid
+  relatedAuditId String?               @map("related_audit_id") @db.Uuid
+  description    String
+  status         PrivacyIncidentStatus @default(OPEN)
+  resolution     String?
+  reviewedById   String?               @map("reviewed_by_id") @db.Uuid
+  createdAt      DateTime              @default(now()) @map("created_at")
+  updatedAt      DateTime              @updatedAt @map("updated_at")
+
+  @@index([status])
+  @@map("privacy_incidents")
+}
+
+// ───────────────────────────── AI chatbot ─────────────────────────────
+
+model AiConversation {
+  id          String      @id @default(uuid()) @db.Uuid
+  /// HMAC of the client-held conversation token (lets anonymous users continue a chat).
+  tokenHash   String      @unique @map("token_hash")
+  userId      String?     @map("user_id") @db.Uuid
+  language    Language    @default(en)
+  createdAt   DateTime    @default(now()) @map("created_at")
+  lastActive  DateTime    @default(now()) @map("last_active")
+  expiresAt   DateTime    @map("expires_at")
+  user        User?       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  messages    AiMessage[]
+
+  @@index([expiresAt])
+  @@map("ai_conversations")
+}
+
+model AiMessage {
+  id             String         @id @default(uuid()) @db.Uuid
+  conversationId String         @map("conversation_id") @db.Uuid
+  role           String // user | assistant
+  content        String
+  intent         String?
+  createdAt      DateTime       @default(now()) @map("created_at")
+  conversation   AiConversation @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+
+  @@index([conversationId, createdAt])
+  @@map("ai_messages")
+}
+
+// ───────────────────────────── Contact ─────────────────────────────
+
+model ContactMessage {
+  id        String    @id @default(uuid()) @db.Uuid
+  name      String?
+  email     String?
+  subject   String
+  body      String
+  handledAt DateTime? @map("handled_at")
+  createdAt DateTime  @default(now()) @map("created_at")
+
+  @@map("contact_messages")
+}
