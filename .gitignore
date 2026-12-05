@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.log
+.env
+.env.local
+.env.production
+# Encrypted evidence must never be committed
+server/storage/
+.DS_Store
