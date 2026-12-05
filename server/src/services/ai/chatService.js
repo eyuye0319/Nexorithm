@@ -239,10 +239,14 @@ ${stripped.text}`.trim();
     resources: resources.map(serialiseResource),
     centers: centers.centers.map(serialiseCenter),
     needsLocation: wantCenters && centers.mode === 'all',
-    services: services
-      .filter((x) => x.category !== 'EMERGENCY' || emergency)
-      .slice(0, 4)
-      .map((x) => ({ id: x.id, name: x.name, category: x.category, phone: x.phone, isVerified: x.isVerified, isDemo: x.isDemo })),
+    services: (() => {
+      const seen = new Set();
+      return services
+        .filter((x) => x.category !== 'EMERGENCY' || emergency)
+        .filter((x) => !x.centerId || (!seen.has(x.centerId) && seen.add(x.centerId)))
+        .slice(0, 4)
+        .map((x) => ({ id: x.id, name: x.center ? `${x.center.name}, ${x.center.city}` : x.name, category: x.category, phone: x.phone, isVerified: x.isVerified, isDemo: x.isDemo }));
+    })(),
   };
 }
 

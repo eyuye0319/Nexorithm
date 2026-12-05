@@ -61,6 +61,26 @@ function includesAny(lower, list) {
   return list.some((k) => lower.includes(k.toLowerCase()));
 }
 
+/** Small edit distance, used to accept common misspellings such as "consttiution". */
+function editDistance(a, b) {
+  const d = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array(b.length).fill(0)]);
+  for (let j = 1; j <= b.length; j++) d[0][j] = j;
+  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) {
+    d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
+  }
+  return d[a.length][b.length];
+}
+const FUZZY_WORDS = { constitution: 'constitution', constitutional: 'constitution', proclamation: 'proclamation', criminal: 'criminal' };
+/** Replace near-miss spellings of key legal words with the correct word. */
+export function normaliseLegalSpelling(text) {
+  return text.replace(/[A-Za-z]{7,16}/g, (w) => {
+    const lw = w.toLowerCase();
+    for (const [k, v] of Object.entries(FUZZY_WORDS)) if (lw !== k && Math.abs(lw.length - k.length) <= 2 && editDistance(lw, k) <= 2) return v;
+    return w;
+  });
+}
+
 export function parseArticleRefs(text) {
   const refs = new Set();
   for (const m of text.matchAll(ARTICLE_REF)) {
@@ -73,7 +93,7 @@ export function parseArticleRefs(text) {
 }
 
 export function detectDocumentHints(text) {
-  const lower = text.toLowerCase();
+  const lower = normaliseLegalSpelling(text).toLowerCase();
   return Object.entries(DOCUMENT_HINTS).filter(([, kws]) => includesAny(lower, kws)).map(([slug]) => slug);
 }
 
@@ -83,14 +103,15 @@ const GENERAL_GBV = ['gbv', 'gender-based violence', 'gender based violence', 'v
 const GENERAL_GBV_TOPICS = ['women_rights', 'bodily_integrity', 'security_of_person', 'sexual_violence', 'domestic_violence', 'harmful_practices'];
 
 export function detectLegalTopics(text) {
-  const lower = text.toLowerCase();
+  const lower = normaliseLegalSpelling(text).toLowerCase();
   const found = Object.entries(TOPIC_KEYWORDS).filter(([, kws]) => includesAny(lower, kws)).map(([t]) => t);
   if (includesAny(lower, GENERAL_GBV)) for (const t of GENERAL_GBV_TOPICS) if (!found.includes(t)) found.push(t);
   return found;
 }
 
 export function isLegalQuestion(text, intents = []) {
-  return intents.includes('legal') || includesAny(text.toLowerCase(), LEGAL_CUES) || parseArticleRefs(text).length > 0;
+  const lower = normaliseLegalSpelling(text).toLowerCase();
+  return intents.includes('legal') || includesAny(lower, LEGAL_CUES) || includesAny(lower, GENERAL_GBV) || parseArticleRefs(text).length > 0;
 }
 
 const ARTICLE_SELECT = {
