@@ -1,0 +1,118 @@
+{
+  "document": {
+    "slug": "labour-proclamation-1156-2019",
+    "title": "Labour Proclamation No. 1156/2019",
+    "documentType": "PROCLAMATION",
+    "proclamationNumber": "1156/2019",
+    "issuingAuthority": "House of Peoples' Representatives of the Federal Democratic Republic of Ethiopia (signed by Sahle-Work Zewde, President of the FDRE; spelled 'SAHILEWORK ZEWUDIE' in the source); Federal Negarit Gazette 25th Year No. 89",
+    "publicationDate": "2019-09-05",
+    "sourceUrl": "https://chilot.wordpress.com/wp-content/uploads/2023/02/71e4f-1156.pdf",
+    "sourceNote": "English text taken from a bilingual (Amharic/English) scan of the Federal Negarit Gazette No. 89, Addis Ababa, 5th September 2019 (pages 11691 ff.), hosted by the Chilot legal blog (text layer extracted with pdftotext). Every quoted provision was cross-checked word for word against the HTML transcription at https://www.metaappz.com/References/ethiopian_laws/federal/pr_1156_2019/en/txt, which matches the Gazette wording. The Gazette uses '1/' and 'a)' style numbering, kept as in the source. Spelling and grammar errors in the official English text (e.g. 'the workers has been', 'beverges', 'sex orientation') are kept verbatim. Where a provision is quoted without all its sibling items, the omission is marked '[...]'; nothing else was changed apart from whitespace and joining words hyphenated across line breaks. The ILO NATLEX entry (https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/details?p3_isn=109825) could not be loaded (HTTP 403).",
+    "language": "en",
+    "retrievedAt": "2026-12-05"
+  },
+  "articles": [
+    {
+      "articleNumber": "2(11)",
+      "articleTitle": "Definitions - Sexual harassment",
+      "originalText": "\"Sexual harassment\" means to persuade or convince another through utterances, signs or any other manner, to submit for sexual favor without his/her consent.",
+      "sourceUrl": "https://chilot.wordpress.com/wp-content/uploads/2023/02/71e4f-1156.pdf",
+      "topics": ["sexual_harassment", "workplace_harassment"],
+      "simplifiedExplanation": "Under this labour law, sexual harassment means trying to persuade or convince someone to give sexual favours without their consent. It can be done with words, signs or in any other way."
+    },
+    {
+      "articleNumber": "2(12)",
+      "articleTitle": "Definitions - Sexual violence",
+      "originalText": "\"Sexual violence\" means sexual harassment accompanied by force or an attempt thereof.",
+      "sourceUrl": "https://chilot.wordpress.com/wp-content/uploads/2023/02/71e4f-1156.pdf",
+      "topics": ["sexual_violence", "sexual_harassment", "workplace_harassment"],
+      "simplifiedExplanation": "Under this labour law, sexual violence is sexual harassment that comes with force or an attempt to use force."
+    },
+    {
+      "articleNumber": "2(15)",
+      "articleTitle": "Definitions - Discrimination",
+      "originalText": "\"Discrimination\" any distinction, exclusion or preference made on the basis of nation, race, color, sex, religion, political opinion, national extraction, social origin, HIV/AIDS status, disablement and others which has the effect of nullifying or impairing equality of opportunity or treatment in employment or occupation.",
+      "sourceUrl": "https://chilot.wordpress.com/wp-content/uploads/2023/02/71e4f-1156.pdf",
+      "topics": ["discrimination", "equality"],
+      "simplifiedExplanation": "Discrimination means treating someone differently, excluding them or preferring others because of things like their sex, race, religion, nation, political opinion, social origin, HIV/AIDS status or disability. It counts as discrimination when this removes or reduces equal opportunity or equal treatment at work."
+    },
+    {
+      "articleNumber": "14(1)",
+      "articleTitle": "Prohibited Acts (acts unlawful for an employer)",
+      "originalText": "It shall be unlawful for an employer where any of the following acts are committed by the employer or a managerial employee to: a) Restrain the worker in any manner from exercising his rights or take any retaliatory action against him because he exercises his right; b) Discriminate against female workers, in matters of remuneration, on the ground of their sex orientation; c) Terminate a contract of employment contrary to the provisions of this Proclamation; d) Coerce or in any manner compel any worker to join or not to join a trade union; or to continue or cease membership of a trade union; or to require a worker to quit membership from one union and require him to join another union; or to require him to cast his vote to a certain candidate or not to a candidate in elections for trade union offices; e) Compel any worker to execute any task which is hazardous to his life; f) Discriminate between workers on the basis of Nation, sex, religion, political outlook, HIV/AIDS disablement or disablement or any other grounds; g) Unduly delay a collective bargaining by withholding relevant information for the negotiation or perform any other act contrary to good faith; h) Commit sexual harassment or sexual assault at workplace; i) Physically abuse anyone in a work place; j) Coerce a worker in any manner to work or discharge an obligation.",
+      "sourceUrl": "https://chilot.wordpress.com/wp-content/uploads/2023/02/71e4f-1156.pdf",
+      "topics": ["workplace_harassment", "sexual_harassment", "discrimination", "women_rights"],
+      "simplifiedExplanation": "An employer breaks the law if the employer or a manager commits any of the listed acts. These include committing sexual harassment or sexual assault at the workplace, physically abusing anyone at work, discriminating against female workers in pay, and discriminating between workers because of sex or other grounds. The employer also may not punish a worker for using their rights."
+    },
+    {
+      "articleNumber": "14(2)",
+      "articleTitle": "Prohibited Acts (acts unlawful for a worker)",
+      "originalText": "It shall be unlawful for a worker to: a) Intentionally commit in the workplace any act which endangers life or property; b) Take away property from the work place without the express authorization of the employer; c) Making use of falsified document or an attempt thereof; d) To use drugs prohibited by law or use alcoholic beverges and have impared physical and mental status at the work place; e) Except for HIV/AIDS test, refuse to submit himself for medical examination when required by law or by the employer for good cause; f) Refuse to observe safety and accident prevention rules and to take the necessary safety precautions; g) Conduct meeting during working hours in disregard to the time assigned by the collective agreement or without obtaining the permission of the employer; h) Commit sexual harassment or sexual violence at workplace; i) Physically abuse anyone in a work place.",
+      "sourceUrl": "https://chilot.wordpress.com/wp-content/uploads/2023/02/71e4f-1156.pdf",
+      "topics": ["workplace_harassment", "sexual_harassment", "sexual_violence"],
+      "simplifiedExplanation": "Workers are also forbidden from certain acts at work. These include committing sexual harassment or sexual violence at the workplace and physically abusing anyone at work."
+    },
+    {
+      "articleNumber": "26(2)",
+      "articleTitle": "General (grounds that are not legitimate grounds for termination)",
+      "originalText": "The following shall not be deemed to constitute legitimate grounds for the termination of a contract of employment: a) Member ship of the worker in a trade union or his participation in its lawful activities; b) Seeking or holding office as workers' representative; c) Submission of grievance by the worker against the employer or his participation in judicial or other proceedings; d) The worker's Nation, Sex, Religion, Political outlook, Marital status, Race, Color, Family responsibility, Pregnancy Disablement or Social status.",
+      "sourceUrl": "https://chilot.wordpress.com/wp-content/uploads/2023/02/71e4f-1156.pdf",
+      "topics": ["discrimination", "women_rights", "equality"],
+      "simplifiedExplanation": "An employer may not end a worker's contract because the worker made a complaint (grievance) against the employer or took part in court or other proceedings. An employer also may not end a contract because of the worker's sex, pregnancy, marital status, family responsibility, religion, race or similar personal characteristics."
+    },
+    {
+      "articleNumber": "27(1)(i)",
+      "articleTitle": "Termination of Contract of Employment without Prior Notice (by the employer)",
+      "originalText": "Unless otherwise determined by a collective agreement, a contract of employment shall be terminated without prior notice only on the following grounds : [...] i) Commission of any of the prohibited acts under Article 14 (2) of this Proclamation;",
+      "sourceUrl": "https://chilot.wordpress.com/wp-content/uploads/2023/02/71e4f-1156.pdf",
+      "topics": ["workplace_harassment", "sexual_harassment"],
+      "simplifiedExplanation": "An employer may dismiss a worker without notice if the worker commits one of the acts forbidden to workers in Article 14(2). Those forbidden acts include sexual harassment or sexual violence at the workplace."
+    },
+    {
+      "articleNumber": "32",
+      "articleTitle": "Termination of Contract of Employment without prior notice (by the worker)",
+      "originalText": "1/ The following shall be good causes to terminate a contract of employment without prior notice: a) Where the employer has committed any act contrary to human dignity and morals or other acts punishable under the Criminal Law against the worker; b) Where the workers has been a victim of sexual harassment or sexual violence by the employer or a managerial employee; c) In the case of imminent danger threatening the worker's safety or health, where the employer, having been made aware of such danger, failed to act within the time limit in accordance with the early warning given by the competent authority or appropriate trade union or the worker himself to avert the danger; d) Where the employer has repeatedly failed to fulfill his basic obligations towards the worker as prescribed under this Proclamation, collective agreement, work rules or other relevant laws. 2/ Where a worker terminates his contract of employment for reasons referred to under sub-article (1) of this Article, he shall inform the employer in writing the reasons for termination and the date on which the termination is to take effect.",
+      "sourceUrl": "https://chilot.wordpress.com/wp-content/uploads/2023/02/71e4f-1156.pdf",
+      "topics": ["workplace_harassment", "sexual_harassment", "sexual_violence"],
+      "simplifiedExplanation": "A worker may quit immediately, without giving notice, if the employer or a manager sexually harassed or sexually assaulted them. The same applies if the employer did something against the worker's dignity or committed a crime against them. The worker must tell the employer in writing why they are leaving and on what date."
+    },
+    {
+      "articleNumber": "33",
+      "articleTitle": "Period of Limitation",
+      "originalText": "A worker's right to terminate his contract of employment in accordance with Article 32 (1) of this Proclamation shall expire after fifteen working days from the date on which the act occurred or ceased to exist.",
+      "sourceUrl": "https://chilot.wordpress.com/wp-content/uploads/2023/02/71e4f-1156.pdf",
+      "topics": ["workplace_harassment"],
+      "simplifiedExplanation": "The right to quit without notice under Article 32(1) has a time limit. The worker must use it within fifteen working days from the date the act happened or stopped."
+    },
+    {
+      "articleNumber": "39(1)(d)",
+      "articleTitle": "Severance Pay and Compensation - General",
+      "originalText": "A worker who has completed his probation period and who is not eligible for pension shall have the right to receive severance pay from the employer where: [...] d) Where the worker resigned due to sexual harassment or sexual violence by the employer or managerial employee; or where such act was committed by a co-worker and the incident was reported to the employer but the latter failed to take appropriate measure in due time;",
+      "sourceUrl": "https://chilot.wordpress.com/wp-content/uploads/2023/02/71e4f-1156.pdf",
+      "topics": ["workplace_harassment", "sexual_harassment", "sexual_violence"],
+      "simplifiedExplanation": "A worker who has finished probation and is not entitled to a pension can receive severance pay if they resign because of sexual harassment or sexual violence by the employer or a manager. This also applies when a co-worker did it, the worker reported it to the employer, and the employer did not act properly in time."
+    },
+    {
+      "articleNumber": "41",
+      "articleTitle": "Compensation for Termination of Contract of Employment without Notice",
+      "originalText": "1) A worker who terminates his contract of employment in accordance with Article 32(1) of this Proclamation shall be entitled, in addition to the severance pay referred to in Article 40 of this Proclamation, to a payment of compensation which shall be thirty times his daily wages of the last week of service. This provision shall apply to a worker covered by the relevant pension law. 2) However, where the termination is based on Article 32 (1) (b) the worker shall, in addition to severance pay, be entitled to compensation of his daily wage multiplied by ninety. This provision shall also apply to a worker covered by the relevant pension law.",
+      "sourceUrl": "https://chilot.wordpress.com/wp-content/uploads/2023/02/71e4f-1156.pdf",
+      "topics": ["workplace_harassment", "sexual_harassment", "sexual_violence"],
+      "simplifiedExplanation": "A worker who quits without notice for a reason in Article 32(1) gets severance pay plus compensation of 30 days' wages. If the reason was sexual harassment or sexual violence by the employer or a manager (Article 32(1)(b)), the compensation is 90 days' wages in addition to severance pay. This also applies to workers covered by the pension law."
+    },
+    {
+      "articleNumber": "87",
+      "articleTitle": "Working Conditions of Women - General",
+      "originalText": "1/ Women shall not be discriminated against in all respects on the basis of their sex. 2/ Without prejudice to the generality of Sub-Article (1) of this Article, priority shall be given to women if they get equal result with men when competing for employment, promotion or any other benefit. 3/ It is prohibited to assign women on works that may be listed by the Ministry to be particularly dangerous to women or hazardous to their health. 4/ No pregnant woman shall be assigned to night work between 10 p.m. and 6 a.m. or be assigned on overtime work. 5/ She shall be transferred to another place of work if her job is hazardous to her health or to the fetus as ascertained by a physician. 6/ An employer shall not terminate the contract of employment of women during her pregnancy and until four months after her confinement. 7/ Notwithstanding the provisions of Sub-Article (6) of this Article, contract of employment may be terminated for reasons stipulated under Article 27 (b-k) and Article 29 (3) but not related pregnancy and delivery.",
+      "sourceUrl": "https://chilot.wordpress.com/wp-content/uploads/2023/02/71e4f-1156.pdf",
+      "topics": ["women_rights", "discrimination", "equality"],
+      "simplifiedExplanation": "Women must not be discriminated against at work because of their sex, and a woman gets priority when her result equals a man's in competition for a job, promotion or other benefit. Pregnant women may not be given night work (10 p.m. to 6 a.m.) or overtime, and must be moved if a doctor finds the job hazardous. An employer may not dismiss a woman during pregnancy or until four months after giving birth, except for certain listed reasons unrelated to pregnancy and delivery."
+    }
+  ],
+  "notFound": [
+    {
+      "articleNumber": "specific harassment complaint procedure",
+      "reason": "No article was found in the loaded text that sets up a dedicated internal complaint or investigation procedure for workplace sexual harassment. The provisions found are Art. 32(2) (the worker's written notice when quitting), Art. 33 (15-working-day limit) and Art. 26(2)(c) (submitting a grievance is not a legitimate ground for dismissal). General labour-dispute and inspection provisions elsewhere in the Proclamation were not reviewed or extracted."
+    }
+  ]
+}
