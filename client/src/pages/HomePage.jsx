@@ -96,16 +96,16 @@ function HeroImage() {
   const [failed, setFailed] = useState(false);
   return (
     <div className="relative mx-auto w-full max-w-md lg:max-w-none">
-      <div className="absolute -inset-4 rounded-[2.75rem] bg-gradient-to-br from-lavender/60 via-lilac/60 to-transparent blur-2xl" aria-hidden />
-      <div className="relative aspect-[3/2] overflow-hidden rounded-[2.25rem] shadow-2xl shadow-brand-darker/20 ring-1 ring-white/60 ">
+      <div className="absolute -inset-4 rounded-[2.75rem] bg-gradient-to-br from-lavender/40 via-lilac/40 to-transparent blur-2xl" aria-hidden />
+      <div className="relative aspect-[3/2] overflow-hidden rounded-[2.25rem] shadow-xl shadow-brand-darker/10 ring-1 ring-lilac/80">
         {!failed ? (
-          <img src="/images/hero.jpg" alt={t('home.heroImageAlt')} onError={() => setFailed(true)} className="h-full w-full object-cover object-[50%_40%]" loading="eager" />
+          <img src="/images/hero.jpg" alt={t('home.heroImageAlt')} onError={() => setFailed(true)} className="h-full w-full object-cover object-[50%_40%] saturate-[.7] brightness-[1.02] contrast-[.95]" loading="eager" />
         ) : (
           <div className="grid h-full w-full place-items-center bg-gradient-to-br from-lilac via-pale to-white">
             <Logo className="h-28 w-28 opacity-90" />
           </div>
         )}
-        {!failed && <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-brand-darker/30 to-transparent" aria-hidden />}
+        {!failed && <div className="pointer-events-none absolute inset-0 bg-gradient-to-br from-pale/35 via-lilac/15 to-lavender/30" aria-hidden />}
       </div>
       <div className="absolute -bottom-5 left-6 flex items-center gap-2.5 rounded-2xl bg-white/95 px-4 py-3 shadow-xl shadow-brand-darker/10 ring-1 ring-lilac backdrop-blur sm:left-8">
         <span className="grid h-9 w-9 place-items-center rounded-xl bg-emerald-50"><ShieldCheck className="h-5 w-5 text-success-dark" aria-hidden /></span>
