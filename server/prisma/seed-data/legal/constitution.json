@@ -1,0 +1,95 @@
+{
+  "document": {
+    "slug": "fdre-constitution",
+    "title": "Constitution of the Federal Democratic Republic of Ethiopia",
+    "documentType": "CONSTITUTION",
+    "proclamationNumber": "1/1995",
+    "issuingAuthority": "Ratified by the Nations, Nationalities and Peoples of Ethiopia through their elected Representatives on 8 December 1994; pronounced in force by Proclamation No. 1/1995 signed by the President of the Federal Democratic Republic of Ethiopia (Federal Negarit Gazeta, 1st Year No. 1)",
+    "publicationDate": "1995-08-21",
+    "sourceUrl": "https://humanrts.umn.edu/research/Proclamation%20no.1-1995.pdf",
+    "sourceNote": "Primary source: scan of the official Federal Negarit Gazeta, 1st Year No. 1, Addis Ababa, 21st August 1995 (bilingual Amharic/English), Proclamation No. 1/1995, hosted by the University of Minnesota Human Rights Library; English text taken from the PDF's OCR text layer. Per Article 106 of the Constitution, the Amharic version has final legal authority; this is the official English text. Only unambiguous OCR/line-break glitches were corrected, using the clean Constitute Project edition (https://www.constituteproject.org/constitution/Ethiopia_1994.pdf, PDF generated 27 Apr 2022) and WIPO Lex (https://www.wipo.int/wipolex/en/text/234349) as checks: Art. 9(1) 'ofthe' -> 'of the'; Art. 18(3) 'Noone ... compulsQI)'' -> 'No one ... compulsory labour.' (end of line lost at page break); Art. 18(4)(d) 'volun-tarily' -> 'voluntarily'; Art. 35(1) 'Women shall;' -> 'Women shall,'; Art. 35(5)(a) 'bylaw' -> 'by law'; Art. 35(5)(b) 'prenata11eave' -> 'prenatal leave'; Art. 35(6) 'desig-ning' -> 'designing'. REVIEWER CHECK: Art. 9(4) the Gazeta text layer reads 'intenational'; rendered 'international' (as in Constitute Project and WIPO Lex) but it may be a printing typo in the Gazeta itself. Kept as in the Gazeta although other copies differ: Art. 16 'Every one' (Constitute Project: 'Everyone'); Art. 35(3) 'so as to enable them compete' (WIPO Lex/derechos.org: 'enable them to compete'); Art. 35(5)(a) 'wellbeing' (Constitute Project/WIPO Lex: 'well-being'); Art. 18(4) sub-items lettered '(a)'-'(d)' (Constitute Project: 'a.'-'d.').",
+    "language": "en",
+    "retrievedAt": "2026-12-05"
+  },
+  "articles": [
+    {
+      "articleNumber": "9",
+      "articleTitle": "Supremacy of the Constitution",
+      "originalText": "1. The Constitution is the supreme law of the land. Any law, customary practice or a decision of an organ of state or a public official which contravenes this Constitution shall be of no effect.\n2. All citizens, organs of state, political organizations, other associations as well as their officials have the duty to ensure observance of the Constitution and to obey it.\n3. It is prohibited to assume state power in any manner other than that provided under the Constitution.\n4. All international agreements ratified by Ethiopia are an integral part of the law of the land.",
+      "sourceUrl": "https://humanrts.umn.edu/research/Proclamation%20no.1-1995.pdf",
+      "topics": [
+        "constitution_supremacy"
+      ],
+      "simplifiedExplanation": "The Constitution is the highest law in Ethiopia. Any law, customary practice, or decision by a government body or official that goes against it has no effect. Everyone, including government bodies and organizations, must respect and obey the Constitution. International agreements that Ethiopia has ratified are also part of Ethiopian law."
+    },
+    {
+      "articleNumber": "13",
+      "articleTitle": "Scope of Application and Interpretation",
+      "originalText": "1. All Federal and State legislative, executive and judicial organs at all levels shall have the responsibility and duty to respect and enforce the provisions of this Chapter.\n2. The fundamental rights and freedoms specified in this Chapter shall be interpreted in a manner conforming to the principles of the Universal Declaration of Human Rights, International Covenants on Human Rights and international instruments adopted by Ethiopia.",
+      "sourceUrl": "https://humanrts.umn.edu/research/Proclamation%20no.1-1995.pdf",
+      "topics": [
+        "rights_interpretation"
+      ],
+      "simplifiedExplanation": "All federal and regional law-makers, government offices, and courts at every level have a duty to respect and enforce the fundamental rights in this part of the Constitution. These rights must be understood in a way that matches the Universal Declaration of Human Rights, the international human rights covenants, and other international instruments Ethiopia has adopted."
+    },
+    {
+      "articleNumber": "14",
+      "articleTitle": "Rights to life, the Security of Person and Liberty",
+      "originalText": "Every person has the inviolable and inalienable right to life, the security of person and liberty.",
+      "sourceUrl": "https://humanrts.umn.edu/research/Proclamation%20no.1-1995.pdf",
+      "topics": [
+        "security_of_person"
+      ],
+      "simplifiedExplanation": "Every person has a right to life, to personal safety, and to liberty. These rights cannot be violated and cannot be taken away or given up."
+    },
+    {
+      "articleNumber": "16",
+      "articleTitle": "The Right of the Security of Person",
+      "originalText": "Every one has the right to protection against bodily harm.",
+      "sourceUrl": "https://humanrts.umn.edu/research/Proclamation%20no.1-1995.pdf",
+      "topics": [
+        "security_of_person",
+        "bodily_integrity"
+      ],
+      "simplifiedExplanation": "Everyone has the right to be protected from physical harm to their body. This right applies to every person."
+    },
+    {
+      "articleNumber": "18",
+      "articleTitle": "Prohibition against Inhuman Treatment",
+      "originalText": "1. Everyone has the right to protection against cruel, inhuman or degrading treatment or punishment.\n2. No one shall be held in slavery or servitude. Trafficking in human beings for whatever purpose is prohibited.\n3. No one shall be required to perform forced or compulsory labour.\n4. For the purpose of sub-Article 3 of this Article the phrase \"forced or compulsory labour\" shall not include:\n(a) Any work or service normally required of a person who is under detention in consequence of a lawful order, or of a person during conditional release from such detention;\n(b) In the case of conscientious objectors, any service exacted in lieu of compulsory military service;\n(c) Any service exacted in cases of emergency or calamity threatening the life or well-being of the community;\n(d) Any economic and social development activity voluntarily performed by a community within its locality.",
+      "sourceUrl": "https://humanrts.umn.edu/research/Proclamation%20no.1-1995.pdf",
+      "topics": [
+        "degrading_treatment",
+        "trafficking"
+      ],
+      "simplifiedExplanation": "Everyone has the right to be protected from cruel, inhuman, or degrading treatment or punishment. No one may be kept in slavery or servitude, and trafficking in human beings for any purpose is prohibited. No one may be forced to do forced or compulsory labour; the article lists a few kinds of work that do not count as forced labour, such as certain work by people lawfully detained or service in emergencies."
+    },
+    {
+      "articleNumber": "25",
+      "articleTitle": "Right to Equality",
+      "originalText": "All persons are equal before the law and are entitled without any discrimination to the equal protection of the law. In this respect, the law shall guarantee to all persons equal and effective protection without discrimination on grounds of race, nation, nationality, or other social origin, colour, sex, language, religion, political or other opinion, property, birth or other status.",
+      "sourceUrl": "https://humanrts.umn.edu/research/Proclamation%20no.1-1995.pdf",
+      "topics": [
+        "equality",
+        "discrimination"
+      ],
+      "simplifiedExplanation": "Everyone is equal before the law and has the right to the law's equal protection without discrimination. The law must protect everyone equally and effectively, regardless of things like race, nationality, colour, sex, language, religion, political opinion, property, birth, or other status."
+    },
+    {
+      "articleNumber": "35",
+      "articleTitle": "Rights of Women",
+      "originalText": "1. Women shall, in the enjoyment of rights and protections provided for by this Constitution, have equal right with men.\n2. Women have equal rights with men in marriage as prescribed by this Constitution.\n3. The historical legacy of inequality and discrimination suffered by women in Ethiopia taken into account, women, in order to remedy this legacy, are entitled to affirmative measures. The purpose of such measures shall be to provide special attention to women so as to enable them compete and participate on the basis of equality with men in political, social and economic life as well as in public and private institutions.\n4. The State shall enforce the right of women to eliminate the influences of harmful customs. Laws, customs and practices that oppress or cause bodily or mental harm to women are prohibited.\n5. (a) Women have the right to maternity leave with full pay. The duration of maternity leave shall be determined by law taking into account the nature of the work, the health of the mother and the wellbeing of the child and family.\n(b) Maternity leave may, in accordance with the provisions of law, include prenatal leave with full pay.\n6. Women have the right to full consultation in the formulation of national development policies, the designing and execution of projects, and particularly in the case of projects affecting the interests of women.\n7. Women have the right to acquire, administer, control, use and transfer property. In particular, they have equal rights with men with respect to use, transfer, administration and control of land. They shall also enjoy equal treatment in the inheritance of property.\n8. Women shall have a right to equality in employment, promotion, pay, and the transfer of pension entitlements.\n9. To prevent harm arising from pregnancy and childbirth and in order to safeguard their health, women have the right of access to family planning education, information and capacity.",
+      "sourceUrl": "https://humanrts.umn.edu/research/Proclamation%20no.1-1995.pdf",
+      "topics": [
+        "women_rights",
+        "equality",
+        "harmful_practices",
+        "bodily_integrity",
+        "family_property",
+        "discrimination"
+      ],
+      "simplifiedExplanation": "Women have the same rights and protections as men under the Constitution, including equal rights in marriage. The State must enforce women's right to be free from the influence of harmful customs, and laws, customs and practices that oppress women or cause them physical or mental harm are prohibited. Women also have rights to affirmative measures, maternity leave with full pay, owning and controlling property and land, equal inheritance, equality at work, and access to family planning education and information."
+    }
+  ],
+  "notFound": []
+}
