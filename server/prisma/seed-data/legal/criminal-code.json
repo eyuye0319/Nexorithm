@@ -1,0 +1,244 @@
+{
+  "document": {
+    "slug": "criminal-code-414-2004",
+    "title": "The Criminal Code of the Federal Democratic Republic of Ethiopia",
+    "documentType": "PROCLAMATION",
+    "proclamationNumber": "414/2004",
+    "issuingAuthority": "Federal Democratic Republic of Ethiopia; proclaimed pursuant to Article 55(1) of the Constitution of the FDRE, signed by Girma Wolde Giorgis, President of the Federal Democratic Republic of Ethiopia (as stated in the source)",
+    "publicationDate": "2005-05-09",
+    "sourceUrl": "https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/et/et011en.pdf",
+    "sourceNote": "English text from the PDF hosted by WIPO Lex (WIPO Lex page https://www.wipo.int/edocs/lexdocs/laws/en/et/et011en.pdf, which links to the PDF; WIPO metadata: 'Adopted: May 9, 2005'). The PDF has a text layer (not OCR); text was extracted with pdftotext. publicationDate is the 'Done at Addis Ababa, this 9th day of May 2005' date, which the source also gives as the date of entry into force; the source says the Code was published in a separate volume of the Federal Negarit Gazeta under Proclamation No. 414/2004 but does not state the Gazette issue date. Only whitespace was normalised: hyphenated words split across lines were rejoined ('old-age' in Art. 620(2)(c), 'feeble-minded' in Art. 623). The heading of Art. 626 reads 'ofThirteen' in the PDF and is given as 'of Thirteen'. Typographical oddities left as in the source: a stray full stop in the heading of Art. 623 ('Deluded. Persons') and a stray quotation mark in Art. 626(4)(a) ('sub-article\" (1)'). Not compared against the printed Negarit Gazeta or the Amharic version, which is authoritative; later amendments, if any, are not reflected.",
+    "language": "en",
+    "retrievedAt": "2026-12-05"
+  },
+  "articles": [
+    {
+      "articleNumber": "553",
+      "articleTitle": "Principle",
+      "originalText": "(1) Whoever intentionally or by negligence causes bodily injury to another or impairs his health, by whatever means or in any manner, is punishable in accordance with the provisions of this Chapter.\nThese provisions embrace all manner of bodily assaults, blows, wounds, maiming, injuries or harm, and all damage to the physical or mental health of an individual.\n(2) Compensation to the injured party is determined by the Court in light of the gravity of the injury and the position of the parties, in accordance with the general provisions of this Code (Art. 101).",
+      "sourceUrl": "https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/et/et011en.pdf",
+      "topics": [
+        "bodily_integrity",
+        "security_of_person"
+      ],
+      "simplifiedExplanation": "This article sets the general rule for the chapter on crimes against the person and health: anyone who intentionally or by negligence causes bodily injury to another or harms their health, by any means, is punishable under this chapter. It covers all kinds of assaults, blows, wounds, injuries and harm, including damage to physical or mental health. The Court decides compensation for the injured person based on how serious the injury is and the position of the parties."
+    },
+    {
+      "articleNumber": "564",
+      "articleTitle": "Violence Against a Marriage Partner or a Person Cohabiting in an Irregular Union",
+      "originalText": "The relevant provision of this Code (Arts. 555 - 560) shall apply to a person who, by doing violence to a marriage partner or a person cohabiting in an irregular union, causes grave or common injury to his /her physical or mental health.",
+      "sourceUrl": "https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/et/et011en.pdf",
+      "topics": [
+        "domestic_violence",
+        "bodily_integrity",
+        "security_of_person"
+      ],
+      "simplifiedExplanation": "This article says that a person who uses violence against a marriage partner, or against someone they live with in an irregular union, and causes grave or common injury to that person's physical or mental health, is dealt with under the Code's provisions on bodily injury (Articles 555 to 560)."
+    },
+    {
+      "articleNumber": "565",
+      "articleTitle": "Female Circumcision",
+      "originalText": "Whoever circumcises a woman of any age, is punishable with simple imprisonment for not less than three months, or fine not less than five hundred Birr.",
+      "sourceUrl": "https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/et/et011en.pdf",
+      "topics": [
+        "fgm",
+        "harmful_practices",
+        "bodily_integrity"
+      ],
+      "simplifiedExplanation": "This article makes it a crime to circumcise a woman of any age. The penalty stated is simple imprisonment for not less than three months, or a fine of not less than five hundred Birr."
+    },
+    {
+      "articleNumber": "566",
+      "articleTitle": "Infibulation of the Female Genitalia",
+      "originalText": "(1) Whoever infibulates the genitalia of a woman, is punishable with rigorous imprisonment from three years to five years.\n(2) Where injury to body or health has resulted due to the act prescribed in sub-article (1) above, subject to the provision of the Criminal Code which provides for a more severe penalty, the punishment shall be rigorous imprisonment from five years to ten years.",
+      "sourceUrl": "https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/et/et011en.pdf",
+      "topics": [
+        "fgm",
+        "harmful_practices",
+        "bodily_integrity"
+      ],
+      "simplifiedExplanation": "This article makes it a crime to infibulate the genitalia of a woman, punishable with rigorous imprisonment from three years to five years. If the act causes injury to body or health, the punishment is rigorous imprisonment from five years to ten years, unless another provision of the Code gives a more severe penalty."
+    },
+    {
+      "articleNumber": "587",
+      "articleTitle": "Abduction of a Woman",
+      "originalText": "(1) Whoever with intent to marry a woman abducts her by violence, or commits such an act after having obtained her consent by intimidation, threat, trickery or deceit, is punishable with rigorous imprisonment from three years to ten years.\n(2) Where the act of abduction is accompanied by rape, the perpetrator shall be liable to the punishment prescribed for rape in this Code.\n(3) The conclusion of a marriage between the abductor and the abducted subsequent to the abduction shall not preclude criminal liability.\n(4) Nothing shall affect the right of the victim to claim compensation under civil law for the moral and material damage she may have sustained as a result of the abduction.",
+      "sourceUrl": "https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/et/et011en.pdf",
+      "topics": [
+        "abduction",
+        "forced_marriage",
+        "marriage_consent",
+        "rape"
+      ],
+      "simplifiedExplanation": "This article makes it a crime to abduct a woman with the intent to marry her, whether by violence or by getting her consent through intimidation, threat, trickery or deceit. The penalty stated is rigorous imprisonment from three years to ten years; if the abduction is accompanied by rape, the punishment prescribed for rape applies. A marriage between the abductor and the abducted woman after the abduction does not remove criminal liability, and the victim keeps her right to claim compensation under civil law."
+    },
+    {
+      "articleNumber": "588",
+      "articleTitle": "Abduction of an Unconscious or Defenceless Woman",
+      "originalText": "Whoever knowing her conditions, intentionally carries off an insane, feeble-minded or retarded woman, one not fully conscious, or one who is incapable or has been rendered incapable of defending herself or of offering resistance, is punishable with rigorous imprisonment from five years to fifteen years.",
+      "sourceUrl": "https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/et/et011en.pdf",
+      "topics": [
+        "abduction",
+        "security_of_person"
+      ],
+      "simplifiedExplanation": "This article makes it a crime to knowingly and intentionally carry off a woman who is insane, feeble-minded or retarded, not fully conscious, or unable to defend herself or resist. The penalty stated is rigorous imprisonment from five years to fifteen years."
+    },
+    {
+      "articleNumber": "589",
+      "articleTitle": "Abduction of a Minor",
+      "originalText": "(1) Whoever abducts another by violence, or commits such an act after having obtained his consent by intimidation or violence, trickery or deceit, is punishable with rigorous imprisonment from five years to fifteen years.\n(2) Whoever knowing his conditions, intentionally carries off an insane, feeble-minded or retarded minor, one not fully conscious, or one who is incapable or has been rendered incapable of defending himself or of offering resistance, is punishable with rigorous imprisonment from seven years to twenty years.\n(3) Whoever carries off, abducts or improperly detains an infant or a young person in order to deprive his parents or lawful guardians of his custody, is punishable with rigorous imprisonment not exceeding five years.\n(4) Where the criminal returns the minor to his parents or lawful guardians within thirty days, and where none of the aggravating circumstances specified in the following Article has obtained, the punishment shall be simple imprisonment not exceeding one year.",
+      "sourceUrl": "https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/et/et011en.pdf",
+      "topics": [
+        "abduction",
+        "security_of_person"
+      ],
+      "simplifiedExplanation": "This article covers abduction of minors. Abduction by violence, intimidation, trickery or deceit is punishable with rigorous imprisonment from five years to fifteen years, and knowingly carrying off a minor who is unable to understand or resist is punishable with rigorous imprisonment from seven years to twenty years. Taking or improperly keeping an infant or young person to deprive the parents or lawful guardians of custody is punishable with rigorous imprisonment not exceeding five years, with a lower penalty if the minor is returned within thirty days and no aggravating circumstances apply."
+    },
+    {
+      "articleNumber": "590",
+      "articleTitle": "Aggravation to the Crime",
+      "originalText": "(1) Where the intimidation, the coercion, the deprivation of powers of decision, the illegal restraint or the abduction is committed:\na) with intent to take unfair advantage of the victim, or to allow another to take advantage of him, or to use him for debauchery or prostitution; or\nb) to exploit him or to hold him to ransom; or\nc) in conditions which are specially cruel, the crime is aggravated, and the punishment shall be in accordance with the following provisions.\n(2) The Court shall pass sentence:\na) of simple imprisonment from three months to five years in the case of intimidation or coercion (Art. 580 to 582);\nb) of rigorous imprisonment not exceeding seven years where there has been deprivation of powers of decision or illegal restraint (Art. 583 and 585);\nc) of rigorous imprisonment from five years to fifteen years in the case of simple abduction (Art. 586 and 587);\nd) of rigorous imprisonment from seven years to twenty years in the case of the abduction of an unconscious or defenceless woman (Art. 588); and\ne) of rigorous imprisonment from ten years to twenty-five years in the case of the abduction of a minor (Art. 589).",
+      "sourceUrl": "https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/et/et011en.pdf",
+      "topics": [
+        "abduction",
+        "sexual_exploitation",
+        "security_of_person"
+      ],
+      "simplifiedExplanation": "This article makes intimidation, coercion, deprivation of powers of decision, illegal restraint or abduction more serious when done to take unfair advantage of the victim, to use the victim for debauchery or prostitution, to exploit the victim or hold them for ransom, or in especially cruel conditions. It then sets higher penalty ranges for each crime, for example rigorous imprisonment from five years to fifteen years for simple abduction (Art. 586 and 587) and from ten years to twenty-five years for abduction of a minor (Art. 589)."
+    },
+    {
+      "articleNumber": "597",
+      "articleTitle": "Trafficking in Women and Children",
+      "originalText": "(1) Whoever by violence, threat, deceit, fraud, kidnapping or by the giving of money or other advantage to the person having control over a woman or a child, recruits, receives, hides, transports, exports or imports a woman or a minor for the purpose of forced labour, is punishable with rigorous imprisonment from five years to twenty years, and fine not exceeding fifty thousand Birr.\n(2) Whoever knowingly carries off, or transports, whether by land, by sea or by air, the victim mentioned in sub-article (1), with the purpose stated therein, or conducts, or aids such traffic, is liable to the penalty prescribed under sub-article (1) above.",
+      "sourceUrl": "https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/et/et011en.pdf",
+      "topics": [
+        "trafficking",
+        "security_of_person"
+      ],
+      "simplifiedExplanation": "This article makes it a crime to recruit, receive, hide, transport, export or import a woman or a minor for forced labour, using violence, threat, deceit, fraud, kidnapping, or by giving money or other advantage to the person who controls the woman or child. The penalty stated is rigorous imprisonment from five years to twenty years, and fine not exceeding fifty thousand Birr. Anyone who knowingly carries off or transports such a victim for that purpose, or conducts or aids such traffic, faces the same penalty."
+    },
+    {
+      "articleNumber": "620",
+      "articleTitle": "Rape",
+      "originalText": "(1) Whoever compels a woman to submit to sexual intercourse outside wedlock, whether by the use of violence or grave intimidation, or after having rendered her unconscious or incapable of resistance, is punishable with rigorous imprisonment from five years to fifteen years.\n(2) Where the crime is committed:\na) on a young woman between thirteen and eighteen years of age; or\nb) on an inmate of an alms-house or asylum or any establishment of health, education, correction, detention or internment which is under the direction, supervision or authority of the accused person, or on anyone who is under the supervision or control of or dependant upon him; or\nc) on a woman incapable of understanding the nature or consequences of the act, or of resisting the act, due to old-age, physical or mental illness, depression or any other reason; or\nd) by a number of men acting in concert, or by subjecting the victim to act of cruelty or sadism, the punishment shall be rigorous imprisonment from five years to twenty years.\n(3) Where the rape has caused grave physical or mental injury or death, the punishment shall be life imprisonment.\n(4) Where the rape is related to illegal restraint or abduction of the victim, or where communicable disease has been transmitted to her, the relevant provisions of this Code shall apply concurrently.",
+      "sourceUrl": "https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/et/et011en.pdf",
+      "topics": [
+        "rape",
+        "sexual_violence"
+      ],
+      "simplifiedExplanation": "This article defines rape as compelling a woman to submit to sexual intercourse outside wedlock by violence or grave intimidation, or after making her unconscious or unable to resist, punishable with rigorous imprisonment from five years to fifteen years. The punishment is rigorous imprisonment from five years to twenty years in listed situations, such as when the victim is between thirteen and eighteen years of age, is under the offender's authority or control, is unable to understand or resist, or when several men act together or the victim is subjected to cruelty. If the rape causes grave physical or mental injury or death, the punishment is life imprisonment."
+    },
+    {
+      "articleNumber": "621",
+      "articleTitle": "Compelling a Man to Sexual Intercourse",
+      "originalText": "A woman who compels a man to sexual intercourse with herself, is punishable with rigorous imprisonment not exceeding five years.",
+      "sourceUrl": "https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/et/et011en.pdf",
+      "topics": [
+        "sexual_violence"
+      ],
+      "simplifiedExplanation": "This article makes it a crime for a woman to compel a man to have sexual intercourse with her. The penalty stated is rigorous imprisonment not exceeding five years."
+    },
+    {
+      "articleNumber": "622",
+      "articleTitle": "Sexual Outrages Accompanied by Violence",
+      "originalText": "Whoever, by the use of violence or grave intimidation, or after having in any other way rendered his victim incapable of offering resistance, compels a person of the opposite sex, to perform or to submit to an act corresponding to the sexual act, or any other indecent act, is punishable with simple imprisonment for not less than one year, or rigorous imprisonment not exceeding ten years.",
+      "sourceUrl": "https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/et/et011en.pdf",
+      "topics": [
+        "sexual_violence",
+        "bodily_integrity"
+      ],
+      "simplifiedExplanation": "This article makes it a crime to use violence or grave intimidation, or otherwise make a victim unable to resist, in order to compel a person of the opposite sex to perform or submit to an act corresponding to the sexual act or any other indecent act. The penalty stated is simple imprisonment for not less than one year, or rigorous imprisonment not exceeding ten years."
+    },
+    {
+      "articleNumber": "623",
+      "articleTitle": "Sexual Outrages on Unconscious or Deluded. Persons, or on Persons Incapable of Resisting",
+      "originalText": "Whoever, knowing of his victim's incapacity, but without using violence or intimidation, performs sexual intercourse, or commits a like or any other indecent act, with an idiot, with a feeble-minded or retarded, insane or unconscious person, or with a person who is for any other reason incapable of understanding the nature or consequences of the act, is punishable, according to the circumstances of the case, with simple imprisonment for not less than one year, or with rigorous imprisonment not exceeding fifteen years.",
+      "sourceUrl": "https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/et/et011en.pdf",
+      "topics": [
+        "sexual_violence",
+        "rape"
+      ],
+      "simplifiedExplanation": "This article makes it a crime, without using violence or intimidation, to knowingly have sexual intercourse or commit any other indecent act with a person who is unconscious, has a mental disability or illness, or for any other reason cannot understand the nature or consequences of the act. The penalty stated is simple imprisonment for not less than one year, or rigorous imprisonment not exceeding fifteen years, according to the circumstances of the case."
+    },
+    {
+      "articleNumber": "624",
+      "articleTitle": "Sexual Outrages on Persons in Hospital, Interned or Under Detention",
+      "originalText": "Whoever, by taking advantage of his position, office or state, has sexual intercourse or performs an act corresponding to the sexual act or any other indecent act with an inmate of a hospital, an alms-house or an asylum, or any establishment of education, correction, internment or detention, who is under his direction, supervision or authority, is punishable, according to the circumstances of the case, with simple imprisonment for not less than one year, or with rigorous imprisonment not exceeding fifteen years.",
+      "sourceUrl": "https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/et/et011en.pdf",
+      "topics": [
+        "sexual_violence",
+        "sexual_exploitation"
+      ],
+      "simplifiedExplanation": "This article makes it a crime for a person to use their position, office or state to have sexual intercourse or commit any other indecent act with an inmate of a hospital, alms-house, asylum, or an establishment of education, correction, internment or detention who is under their direction, supervision or authority. The penalty stated is simple imprisonment for not less than one year, or rigorous imprisonment not exceeding fifteen years, according to the circumstances of the case."
+    },
+    {
+      "articleNumber": "625",
+      "articleTitle": "Taking Advantage of the Distress or Dependence of a Woman",
+      "originalText": "Whoever, apart from the cases specified in the preceding Article, procures from a woman sexual intercourse or any other indecent act by taking advantage of her material or mental distress or of the authority he exercises over her by virtue of his position, function or capacity as protector, teacher, master or employer, or by virtue of any other like relationship, is punishable, upon complaint, with simple imprisonment.",
+      "sourceUrl": "https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/et/et011en.pdf",
+      "topics": [
+        "sexual_violence",
+        "sexual_exploitation",
+        "sexual_harassment",
+        "workplace_harassment"
+      ],
+      "simplifiedExplanation": "This article makes it a crime to obtain sexual intercourse or any other indecent act from a woman by taking advantage of her material or mental distress, or of authority over her as a protector, teacher, master, employer or similar relationship. It is punishable, upon complaint, with simple imprisonment."
+    },
+    {
+      "articleNumber": "626",
+      "articleTitle": "Sexual Outrages on Minors between the Ages of Thirteen and Eighteen Years",
+      "originalText": "(1) Whoever performs sexual intercourse with a minor of the opposite sex, who is between the ages of thirteen and eighteen years, or causes her to perform such an act with her, is punishable with rigorous imprisonment from three years to fifteen years.\n(2) A woman who causes a male minor between the ages of thirteen and eighteen years, to perform sexual intercourse with her, is punishable with rigorous imprisonment not exceeding seven years.\n(3) Whoever performs an act corresponding to the sexual act or any other indecent act upon a minor, of the opposite sex who is between the ages of thirteen and eighteen years, induces him to perform such an act, or deliberately performs such an act in his presence, is punishable with simple imprisonment not less than three months or with rigorous imprisonment not exceeding five years.\n(4) Where the victim is the pupil, apprentice, domestic servant or ward of the criminal, or a child entrusted to his custody or care, or in any other way directly dependant upon or subordinate to him, the punishment shall be:\na) with rigorous imprisonment from five years to twenty years in respect of the crime specified in sub-article\" (1) above;\nb) with rigorous imprisonment from three years to ten years in respect of the crime specified in sub-article (2) above; or\nc) with rigorous imprisonment not exceeding seven years in respect of the crime specified in sub-article (3) above.\n(5) Where the sexual outrage has caused grave bodily or mental injury to or death of the victim, the relevant provision of this Code shall apply concurrently.",
+      "sourceUrl": "https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/et/et011en.pdf",
+      "topics": [
+        "child_sexual_abuse",
+        "sexual_violence"
+      ],
+      "simplifiedExplanation": "This article makes it a crime to have sexual intercourse with a minor between thirteen and eighteen years of age, punishable with rigorous imprisonment from three years to fifteen years (or not exceeding seven years where a woman causes a male minor of that age to have intercourse with her). Other indecent acts on such a minor, or in the minor's presence, are punishable with simple imprisonment not less than three months or rigorous imprisonment not exceeding five years. Higher penalties apply when the victim is the offender's pupil, apprentice, domestic servant, ward, or a child in their care or dependent on them."
+    },
+    {
+      "articleNumber": "627",
+      "articleTitle": "Sexual Outrages Committed on Infants",
+      "originalText": "(1) Whoever performs sexual intercourse with a minor of the opposite sex, who is under the age of thirteen years, or causes her to perform such an act with her, is punishable with rigorous imprisonment from thirteen years to twenty-five years.\n(2) A woman who causes a male minor under the age of thirteen years, to perform sexual intercourse with her, is punishable with rigorous imprisonment not exceeding ten years.\n(3) Whoever performs an act corresponding to the sexual act or any other indecent act upon a minor, of the opposite sex who is under age of thirteen years, induces him to perform such an act, or deliberately performs such an act in his presence, is punishable with rigorous imprisonment not exceeding ten years.\n(4) Where the victim is the pupil, apprentice, domestic servant or ward of the criminal, or a child entrusted to his custody or care, or in any other way directly dependant upon or subordinate to him,\na) in respect of the crime prescribed in sub-article (1) above the punishment shall be more severe on such a person than when it is committed by other persons;\nb) in respect of the crime prescribed in sub-article (2) above the punishment shall be rigorous imprisonment from three years to fifteen years.\nc) in respect of the crime prescribed in sub-article (3) above the punishment shall be rigorous imprisonment from three years to fifteen years.\n(5) Where the sexual outrage has caused grave bodily or mental injury to or death of the victim, the punishment shall be rigorous imprisonment for life.",
+      "sourceUrl": "https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/et/et011en.pdf",
+      "topics": [
+        "child_sexual_abuse",
+        "sexual_violence"
+      ],
+      "simplifiedExplanation": "This article makes it a crime to have sexual intercourse with a minor under thirteen years of age, punishable with rigorous imprisonment from thirteen years to twenty-five years (or not exceeding ten years where a woman causes a male minor under thirteen to have intercourse with her). Other indecent acts on such a child, or in the child's presence, are punishable with rigorous imprisonment not exceeding ten years, and heavier punishment applies when the child is in the offender's care or dependent on them. If the act causes grave bodily or mental injury or death, the punishment is rigorous imprisonment for life."
+    },
+    {
+      "articleNumber": "628",
+      "articleTitle": "Other Grounds Aggravating the Crime",
+      "originalText": "In all cases involving rape or sexual outrage (Arts. 620-627), the punishment shall be rigorous imprisonment from five years to twenty-five years, where the relevant provision does not prescribe a more severe penalty:\na) where the victim becomes pregnant; or\nb) where the criminal transmits to the victim a venereal disease with which he knows himself to be infected; or\nc) where the victim is driven to suicide by distress, anxiety, shame or despair.",
+      "sourceUrl": "https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/et/et011en.pdf",
+      "topics": [
+        "rape",
+        "sexual_violence",
+        "child_sexual_abuse"
+      ],
+      "simplifiedExplanation": "This article says that in all cases of rape or sexual outrage under Articles 620 to 627, the punishment is rigorous imprisonment from five years to twenty-five years, unless the relevant article gives a more severe penalty, where the victim becomes pregnant, where the offender knowingly transmits a venereal disease to the victim, or where the victim is driven to suicide by distress, anxiety, shame or despair."
+    },
+    {
+      "articleNumber": "634",
+      "articleTitle": "Habitual Exploitation for Pecuniary Gain",
+      "originalText": "Whoever, for gain, makes a profession of or lives by procuring or on the prostitution or immorality of another, or maintains, as a landlord or keeper, a brothel, is punishable with simple imprisonment and fine.",
+      "sourceUrl": "https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/et/et011en.pdf",
+      "topics": [
+        "sexual_exploitation"
+      ],
+      "simplifiedExplanation": "This article makes it a crime to make a profession of, or live off, procuring or the prostitution or immorality of another person for gain, or to keep a brothel as a landlord or keeper. It is punishable with simple imprisonment and fine."
+    },
+    {
+      "articleNumber": "648",
+      "articleTitle": "Early Marriage",
+      "originalText": "Whoever concludes marriage with a minor apart from circumstances permitted by relevant Family Code is punishable with:\na) rigorous imprisonment not exceeding three years, where the age of the victim is thirteen years or above; or\nb) rigorous imprisonment not exceeding seven years, where the age of the victim is below thirteen years.",
+      "sourceUrl": "https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/et/et011en.pdf",
+      "topics": [
+        "early_marriage",
+        "harmful_practices"
+      ],
+      "simplifiedExplanation": "This article makes it a crime to conclude marriage with a minor outside the circumstances permitted by the relevant Family Code. The penalty stated is rigorous imprisonment not exceeding three years where the victim is thirteen years or above, and rigorous imprisonment not exceeding seven years where the victim is below thirteen years."
+    }
+  ],
+  "notFound": []
+}
