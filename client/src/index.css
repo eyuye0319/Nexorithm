@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #825AC6;
+  --color-brand-dark: #6A43AD;
+  --color-brand-darker: #4E2F86;
+  --color-lavender: #DECCFD;
+  --color-lilac: #E8D9FD;
+  --color-pale: #F8F4FE;
+  --color-success: #10B981;
+  --color-success-dark: #047857;
+  --color-ink: #241A38;
+  --color-muted: #5B5371;
+  --color-danger: #B42318;
+  --color-warning: #B54708;
+  --font-sans: "Inter Variable", "Noto Sans Ethiopic", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; }
+  body { @apply bg-pale text-ink antialiased; }
+  /* Ethiopic script reads better slightly larger with more line height */
+  html:lang(am) body, html:lang(ti) body { line-height: 1.75; }
+  :focus-visible { outline: 3px solid var(--color-brand); outline-offset: 2px; border-radius: 6px; }
+  h1, h2, h3 { @apply text-ink; letter-spacing: -0.01em; }
+}
+
+@layer components {
+  .container-page { @apply mx-auto w-full max-w-6xl px-4 sm:px-6; }
+  .card { @apply rounded-2xl border border-lilac bg-white shadow-sm; }
+  .input {
+    @apply w-full rounded-xl border border-lavender bg-white px-3.5 py-2.5 text-ink placeholder:text-muted/70
+           focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/25 disabled:bg-pale;
+  }
+  .label { @apply mb-1.5 block text-sm font-medium text-ink; }
+  /* Native selects: one small brand chevron everywhere instead of the browser's heavy arrow. */
+  select.input {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23825AC6' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.9rem center;
+    background-size: 1rem;
+    padding-right: 2.5rem;
+  }
+  /* Calm, uniform form fields (report page). */
+  .soft-form .input { @apply min-h-12 rounded-xl border-lilac bg-pale/50 text-[15px] transition-colors hover:border-lavender focus:bg-white; }
+  .soft-form .label { @apply mb-2 text-[13px] font-semibold tracking-wide text-ink/70; }
+  .table-wrap { @apply w-full overflow-x-auto; }
+  .no-select { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+/* Gentle floating motion for the hero illustration (disabled by prefers-reduced-motion above). */
+@keyframes kelela-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+.animate-float { animation: kelela-float 6s ease-in-out infinite; }
+.animate-float-slow { animation: kelela-float 8s ease-in-out infinite; }
