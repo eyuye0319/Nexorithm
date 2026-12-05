@@ -43,6 +43,7 @@ export default function SupportPage() {
   ];
   const cityOptions = [...new Set([...MAJOR_CITIES, ...cities.map((c) => c.city)])].sort((a, b) => a.localeCompare(b));
   const setF = (k, v) => setFilters((f) => ({ ...f, [k]: v }));
+  const nearest = geo.status === 'granted' && centers?.[0]?.distanceKm != null ? centers[0] : null;
 
   return (
     <div className="relative">
@@ -114,8 +115,11 @@ export default function SupportPage() {
                 </div>
               </div>
             ) : (
-              <div className="grid gap-5 md:grid-cols-2">
-                {centers.map((c) => <CenterCard key={c.id} c={c} />)}
+              <div className="space-y-4">
+                {nearest && <NearestCard c={nearest} />}
+                <ul className="divide-y divide-lilac/70 overflow-hidden rounded-3xl bg-white ring-1 ring-lilac/80">
+                  {centers.filter((c) => c !== nearest).map((c) => <CenterRow key={c.id} c={c} />)}
+                </ul>
               </div>
             )}
           </div>
@@ -142,51 +146,54 @@ export default function SupportPage() {
   );
 }
 
-function CenterCard({ c }) {
+const directionsUrl = (c) => (c.latitude != null && c.longitude != null && !c.isDemo
+  ? `https://www.openstreetmap.org/?mlat=${c.latitude}&mlon=${c.longitude}#map=17/${c.latitude}/${c.longitude}` : null);
+const placeOf = (c) => [c.city, c.region !== c.city && c.region].filter(Boolean).join(', ');
+
+/** Highlighted card shown after "Show centers near me". */
+function NearestCard({ c }) {
   const { t } = useI18n();
-  // Demo placeholders ("to be verified") are noise for a survivor: show real details only.
-  const address = !c.isDemo && c.address;
-  const hours = !c.isDemo && c.hours;
-  const directions = c.latitude != null && c.longitude != null && !c.isDemo
-    ? `https://www.openstreetmap.org/?mlat=${c.latitude}&mlon=${c.longitude}#map=17/${c.latitude}/${c.longitude}` : null;
+  const directions = directionsUrl(c);
   return (
-    <article className="flex flex-col rounded-3xl bg-white p-6 shadow-[0_16px_40px_-28px_rgba(78,47,134,0.35)] ring-1 ring-lilac/80 transition hover:ring-lavender">
-      <div className="flex items-start gap-3.5">
-        <span className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-lilac/70"><Building2 className="h-5 w-5 text-brand" aria-hidden /></span>
-        <div className="min-w-0 flex-1">
-          <h3 className="font-bold leading-snug">{c.name}</h3>
-          <p className="mt-0.5 flex items-center gap-1 text-sm text-muted"><MapPin className="h-3.5 w-3.5" aria-hidden />{[c.city, c.region !== c.city && c.region].filter(Boolean).join(', ')}
-            {c.distanceKm != null && <span className="ml-1 font-semibold text-brand-dark">· {t('common.km', { km: c.distanceKm })}</span>}</p>
-        </div>
+    <article className="flex flex-col gap-4 rounded-3xl bg-gradient-to-br from-lilac/70 via-pale to-white p-6 ring-1 ring-lavender sm:flex-row sm:items-center">
+      <span className="grid h-14 w-14 shrink-0 place-items-center rounded-2xl bg-white ring-1 ring-lavender/70"><Navigation className="h-6 w-6 text-brand" aria-hidden /></span>
+      <div className="min-w-0 flex-1">
+        <p className="text-xs font-semibold uppercase tracking-[0.15em] text-brand">{t('support.nearestToYou')}</p>
+        <h3 className="mt-1 text-xl font-bold leading-snug">{c.name}</h3>
+        <p className="mt-1 flex flex-wrap items-center gap-x-2 text-sm text-muted"><MapPin className="h-3.5 w-3.5" aria-hidden />{placeOf(c)}
+          {c.distanceKm != null && <span className="font-semibold text-brand-dark">· {t('common.km', { km: c.distanceKm })}</span>}</p>
+        {c.phone && c.isVerified && <a className="mt-1 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-dark hover:underline" href={`tel:${c.phone}`}><Phone className="h-4 w-4" aria-hidden />{c.phone}</a>}
+      </div>
+      <div className="flex items-center gap-3">
         <VerificationBadge isVerified={c.isVerified} isDemo={c.isDemo} />
+        {directions && (
+          <a href={directions} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 rounded-full bg-brand px-5 py-2.5 text-sm font-semibold text-white hover:bg-brand-dark">
+            <Navigation className="h-4 w-4" aria-hidden />{t('support.directions')}
+          </a>
+        )}
       </div>
-
-      <div className="mt-4 space-y-2 text-sm">
-        {address && <p className="flex gap-2 text-ink/80"><MapPin className="mt-0.5 h-4 w-4 shrink-0 text-muted" aria-hidden />{address}</p>}
-        <p className="flex gap-2 text-ink/80"><Phone className="mt-0.5 h-4 w-4 shrink-0 text-muted" aria-hidden />
-          {c.phone && c.isVerified ? <a className="font-semibold text-brand-dark hover:underline" href={`tel:${c.phone}`}>{c.phone}</a> : <span className="text-muted">{t('support.noPhone')}</span>}
-        </p>
-        {hours && <p className="flex gap-2 text-ink/80"><Clock className="mt-0.5 h-4 w-4 shrink-0 text-muted" aria-hidden />{hours}</p>}
-      </div>
-
-      {c.services.length > 0 && (
-        <ul className="mt-4 flex flex-wrap gap-1.5" aria-label={t('support.services')}>
-          {c.services.map((s) => {
-            const Icon = CAT_ICON[s.category] ?? HeartHandshake;
-            return (
-              <li key={s.id} title={s.description || s.name} className="inline-flex items-center gap-1.5 rounded-full bg-pale px-3 py-1 text-xs font-medium text-brand-darker ring-1 ring-lilac">
-                <Icon className="h-3.5 w-3.5 text-brand" aria-hidden />{t(`serviceCategory.${s.category}`)}
-              </li>
-            );
-          })}
-        </ul>
-      )}
-
-      {directions && (
-        <a href={directions} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex items-center gap-1.5 self-start text-sm font-semibold text-brand-dark hover:underline">
-          <Navigation className="h-4 w-4" aria-hidden />{t('support.directions')}
-        </a>
-      )}
     </article>
+  );
+}
+
+/** One compact row per center. */
+function CenterRow({ c }) {
+  const { t } = useI18n();
+  const directions = directionsUrl(c);
+  return (
+    <li className="flex items-center gap-4 px-5 py-4">
+      <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-lilac/70"><Building2 className="h-5 w-5 text-brand" aria-hidden /></span>
+      <div className="min-w-0 flex-1">
+        <h3 className="font-semibold leading-snug">{c.name}</h3>
+        <p className="mt-0.5 flex flex-wrap items-center gap-x-1.5 text-sm text-muted"><MapPin className="h-3.5 w-3.5" aria-hidden />{placeOf(c)}
+          {c.distanceKm != null && <span className="font-semibold text-brand-dark">· {t('common.km', { km: c.distanceKm })}</span>}
+          {c.phone && c.isVerified && <a className="ml-2 font-semibold text-brand-dark hover:underline" href={`tel:${c.phone}`}>{c.phone}</a>}</p>
+      </div>
+      <span className="hidden sm:block"><VerificationBadge isVerified={c.isVerified} isDemo={c.isDemo} /></span>
+      {directions ? (
+        <a href={directions} target="_blank" rel="noopener noreferrer" aria-label={`${t('support.directions')}: ${c.name}`} title={t('support.directions')}
+          className="grid h-10 w-10 shrink-0 place-items-center rounded-full text-brand-dark ring-1 ring-lavender hover:bg-pale"><Navigation className="h-4 w-4" aria-hidden /></a>
+      ) : <span className="h-10 w-10 shrink-0" aria-hidden />}
+    </li>
   );
 }

@@ -1,14 +1,14 @@
 {
   "_note": "Hospitals publicly reported (UNFPA Ethiopia, UK gov.uk 'Ethiopia: information for survivors of rape and sexual assault', UNICEF) to host a GBV One-Stop Center. NOT verified by Kelela: no phone numbers or addresses are included. Coordinates are given only where a public source located the hospital; others are null. A Super Admin must confirm each entry with the facility before marking it verified.",
   "centers": [
-    { "name": "Gandhi Memorial Hospital — One-Stop Center", "city": "Addis Ababa", "region": "Addis Ababa", "latitude": null, "longitude": null, "source": "UNFPA Ethiopia; gov.uk survivors guide" },
-    { "name": "St. Paul's Hospital Millennium Medical College — One-Stop Center", "city": "Addis Ababa", "region": "Addis Ababa", "latitude": 9.047974, "longitude": 38.727557, "source": "UNFPA Ethiopia; gov.uk survivors guide" },
-    { "name": "Menelik II Comprehensive Specialized Hospital — One-Stop Center", "city": "Addis Ababa", "region": "Addis Ababa", "latitude": 9.0385, "longitude": 38.7743, "source": "UNFPA Ethiopia; gov.uk survivors guide" },
-    { "name": "Tirunesh Beijing General Hospital — One-Stop Center", "city": "Addis Ababa", "region": "Addis Ababa", "latitude": 8.877, "longitude": 38.789, "source": "UNFPA Ethiopia" },
-    { "name": "Abebech Gobena Maternal and Child Health Hospital — One-Stop Center", "city": "Addis Ababa", "region": "Addis Ababa", "latitude": null, "longitude": null, "source": "public reports (medium confidence)" },
-    { "name": "Ayder Comprehensive Specialized Hospital — One-Stop Center", "city": "Mekelle", "region": "Tigray", "latitude": null, "longitude": null, "source": "UNFPA Ethiopia" },
-    { "name": "Dilla University Referral Hospital — One-Stop Center", "city": "Dilla", "region": "South Ethiopia", "latitude": null, "longitude": null, "source": "UNFPA Ethiopia" },
-    { "name": "Jimma University Medical Center — One-Stop Center", "city": "Jimma", "region": "Oromia", "latitude": null, "longitude": null, "source": "public reports (medium confidence)" },
-    { "name": "Hawassa University Comprehensive Specialized Hospital — One-Stop Center", "city": "Hawassa", "region": "Sidama", "latitude": null, "longitude": null, "source": "UNICEF (child-focused; medium confidence)" }
+    { "name": "Gandhi Memorial Hospital", "city": "Addis Ababa", "region": "Addis Ababa", "latitude": null, "longitude": null, "source": "UNFPA Ethiopia; gov.uk survivors guide" },
+    { "name": "St. Paul's Hospital Millennium Medical College", "city": "Addis Ababa", "region": "Addis Ababa", "latitude": 9.047974, "longitude": 38.727557, "source": "UNFPA Ethiopia; gov.uk survivors guide" },
+    { "name": "Menelik II Comprehensive Specialized Hospital", "city": "Addis Ababa", "region": "Addis Ababa", "latitude": 9.0385, "longitude": 38.7743, "source": "UNFPA Ethiopia; gov.uk survivors guide" },
+    { "name": "Tirunesh Beijing General Hospital", "city": "Addis Ababa", "region": "Addis Ababa", "latitude": 8.877, "longitude": 38.789, "source": "UNFPA Ethiopia" },
+    { "name": "Abebech Gobena Maternal and Child Health Hospital", "city": "Addis Ababa", "region": "Addis Ababa", "latitude": null, "longitude": null, "source": "public reports (medium confidence)" },
+    { "name": "Ayder Comprehensive Specialized Hospital", "city": "Mekelle", "region": "Tigray", "latitude": null, "longitude": null, "source": "UNFPA Ethiopia" },
+    { "name": "Dilla University Referral Hospital", "city": "Dilla", "region": "South Ethiopia", "latitude": null, "longitude": null, "source": "UNFPA Ethiopia" },
+    { "name": "Jimma University Medical Center", "city": "Jimma", "region": "Oromia", "latitude": null, "longitude": null, "source": "public reports (medium confidence)" },
+    { "name": "Hawassa University Comprehensive Specialized Hospital", "city": "Hawassa", "region": "Sidama", "latitude": null, "longitude": null, "source": "UNICEF (child-focused; medium confidence)" }
   ]
 }
