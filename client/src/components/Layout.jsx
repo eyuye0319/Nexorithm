@@ -86,7 +86,7 @@ export function Layout() {
             </button>
             <button onClick={quickExit} title={`${t('nav.quickExitHint')} (Esc ×2)`} aria-label={t('nav.quickExitHint')}
               className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-full border border-ink/15 bg-white px-3 py-2 text-sm font-semibold text-ink/80 transition-colors hover:border-ink/40 hover:bg-pale">
-              <EyeOff className="h-4 w-4" aria-hidden /><span className="hidden xl:inline">{t('nav.quickExit')}</span>
+              <EyeOff className="h-4 w-4" aria-hidden /><span className={user ? 'hidden 2xl:inline' : 'hidden xl:inline'}>{t('nav.quickExit')}</span>
             </button>
             {user && <NotificationBell />}
             {user ? (

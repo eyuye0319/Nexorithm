@@ -28,22 +28,29 @@ export default function AdminOverview() {
       <div className="grid gap-6 xl:grid-cols-2">
         <Card>
           <h2 className="mb-4 font-bold">{t('admin.deptPerformance')}</h2>
-          <div className="table-wrap">
-            <table className="w-full text-sm">
-              <thead className="text-left text-xs font-semibold uppercase tracking-wide text-muted"><tr className="border-b border-lilac/70"><th className="py-2 pr-4">{t('admin.byDepartment')}</th><th className="px-3 py-2 text-center">{t('admin.assigned')}</th><th className="px-3 py-2 text-center">{t('admin.active')}</th><th className="px-3 py-2 text-center">{t('admin.completed')}</th><th className="px-3 py-2 text-center">{t('admin.avgDays')}</th></tr></thead>
-              <tbody className="divide-y divide-lilac">
-                {['LEGAL', 'HEALTHCARE', 'PSYCHOLOGICAL'].map((d) => {
-                  const x = s.departments[d] || {};
-                  const pct = x.total ? Math.round((x.completed / x.total) * 100) : 0;
-                  return (
-                    <tr key={d}>
-                      <td className="py-2.5 pr-4 font-medium">{t(`departments.${d}`)}<div className="mt-1 h-1.5 w-28 rounded-full bg-lilac"><div className="h-1.5 rounded-full bg-success" style={{ width: `${pct}%` }} /></div></td>
-                      <td className="px-3 text-center tabular-nums">{x.total ?? 0}</td><td className="px-3 text-center tabular-nums">{x.active ?? 0}</td><td className="px-3 text-center tabular-nums">{x.completed ?? 0}</td><td className="px-3 text-center tabular-nums">{x.avgDaysToComplete ?? '—'}</td>
-                    </tr>
-                  );
-                })}
-              </tbody>
-            </table>
+          <div className="space-y-3">
+            {['LEGAL', 'HEALTHCARE', 'PSYCHOLOGICAL'].map((d) => {
+              const x = s.departments[d] || {};
+              const pct = x.total ? Math.round((x.completed / x.total) * 100) : 0;
+              const cells = [[t('admin.assigned'), x.total ?? 0], [t('admin.active'), x.active ?? 0], [t('admin.completed'), x.completed ?? 0], [t('admin.avgDays'), x.avgDaysToComplete ?? '—']];
+              return (
+                <div key={d} className="rounded-2xl bg-pale/70 p-4 ring-1 ring-lilac/70">
+                  <div className="flex items-center justify-between gap-3">
+                    <p className="font-semibold">{t(`departments.${d}`)}</p>
+                    <p className="text-xs font-semibold text-muted">{pct}%</p>
+                  </div>
+                  <div className="mt-2 h-1.5 rounded-full bg-lilac"><div className="h-1.5 rounded-full bg-success" style={{ width: `${pct}%` }} /></div>
+                  <dl className="mt-3 grid grid-cols-2 gap-2">
+                    {cells.map(([label, value]) => (
+                      <div key={label} className="flex items-center gap-3 rounded-xl bg-white px-3 py-2 ring-1 ring-lilac/60">
+                        <dt className="order-last text-xs leading-snug text-muted">{label}</dt>
+                        <dd className="min-w-[1.5rem] text-lg font-bold tabular-nums">{value}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                </div>
+              );
+            })}
           </div>
         </Card>
         <Card>
