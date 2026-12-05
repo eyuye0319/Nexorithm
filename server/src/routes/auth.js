@@ -120,6 +120,13 @@ router.post('/login', authLimiter, validate(loginSchema), ah(async (req, res) =>
     throw unauthorized('account_inactive', 'This account is not active. Please contact the One-Stop Center coordinator.');
   }
 
+  // Demo setting (development only, see config): the Super Admin signs in with the password alone.
+  if (user.role === 'SUPER_ADMIN' && config.superAdminSkipCode) {
+    const full = await prisma.user.findUnique({ where: { id: user.id }, include: { adminProfile: true, survivorProfile: true } });
+    await startSession(req, res, full, { codeSkipped: true });
+    return res.json({ user: serialiseUser(full) });
+  }
+
   // Invalidate any earlier pending challenges, then issue a new single-use code.
   await prisma.loginChallenge.updateMany({ where: { userId: user.id, consumedAt: null }, data: { consumedAt: new Date() } });
   const code = randomCode(8);
@@ -135,6 +142,19 @@ router.post('/login', authLimiter, validate(loginSchema), ah(async (req, res) =>
   await audit(req, { action: 'auth.code_sent', entityType: 'user', entityId: user.id, actor: user });
   res.json({ challengeId: challenge.id, delivery: 'email', expiresInMinutes: config.loginCodeTtlMinutes });
 }));
+
+async function startSession(req, res, user, context) {
+  const session = await prisma.session.create({
+    data: {
+      userId: user.id,
+      userAgent: req.get('user-agent')?.slice(0, 300),
+      expiresAt: new Date(Date.now() + config.sessionTtlHours * 3600_000),
+    },
+  });
+  await prisma.user.update({ where: { id: user.id }, data: { failedLoginCount: 0, lockedUntil: null, lastLoginAt: new Date() } });
+  res.cookie(SESSION_COOKIE, signSession(session.id, user.id), cookieOptions(config.sessionTtlHours * 3600_000));
+  await audit(req, { action: 'auth.login', entityType: 'user', entityId: user.id, actor: user, ...(context ? { context } : {}) });
+}
 
 // ─── Step 2: verify code → session cookie ───
 const verifySchema = z.object({ challengeId: z.string().uuid(), code: z.string().min(8).max(12) });
@@ -160,16 +180,7 @@ router.post('/verify', codeLimiter, validate(verifySchema), ah(async (req, res) 
 
   const user = ch.user;
   if (user.status !== 'ACTIVE') return fail('inactive');
-  const session = await prisma.session.create({
-    data: {
-      userId: user.id,
-      userAgent: req.get('user-agent')?.slice(0, 300),
-      expiresAt: new Date(Date.now() + config.sessionTtlHours * 3600_000),
-    },
-  });
-  await prisma.user.update({ where: { id: user.id }, data: { failedLoginCount: 0, lockedUntil: null, lastLoginAt: new Date() } });
-  res.cookie(SESSION_COOKIE, signSession(session.id, user.id), cookieOptions(config.sessionTtlHours * 3600_000));
-  await audit(req, { action: 'auth.login', entityType: 'user', entityId: user.id, actor: user });
+  await startSession(req, res, user);
   res.json({ user: serialiseUser(user) });
 }));
 

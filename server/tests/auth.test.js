@@ -1,6 +1,7 @@
 import { test, before, after, describe } from 'node:test';
 import assert from 'node:assert/strict';
 import { app, H, PASSWORD, resetDb, lastCode, login, prisma, request, testOutbox } from './helpers.js';
+import { config } from '../src/config/env.js';
 
 before(resetDb);
 after(() => prisma.$disconnect());
@@ -168,5 +169,26 @@ describe('Authentication', () => {
   test('audit log records logins and failures', async () => {
     assert.ok(await prisma.auditLog.count({ where: { action: 'auth.login', success: true } }) > 0);
     assert.ok(await prisma.auditLog.count({ where: { action: 'auth.login_failed', success: false } }) > 0);
+  });
+});
+
+describe('Demo setting: Super Admin without the emailed code', () => {
+  test('when enabled, only the Super Admin skips the code; every other role still needs it', async () => {
+    config.superAdminSkipCode = true;
+    try {
+      const sa = await request(app).post('/api/auth/login').set(H).send({ email: 'super@test.local', password: PASSWORD });
+      assert.equal(sa.status, 200);
+      assert.equal(sa.body.user.role, 'SUPER_ADMIN');
+      assert.equal(sa.body.challengeId, undefined);
+      assert.ok(String(sa.headers['set-cookie']).includes('sh_session'));
+      const wrong = await request(app).post('/api/auth/login').set(H).send({ email: 'super@test.local', password: 'Wrong-Password-1!' });
+      assert.equal(wrong.status, 401);
+      for (const email of ['legal@test.local', 'medical@test.local', 'psych@test.local', 'a@test.local']) {
+        const r = await request(app).post('/api/auth/login').set(H).send({ email, password: PASSWORD });
+        assert.equal(r.status, 200);
+        assert.ok(r.body.challengeId, `${email} must still get a code`);
+        assert.equal(r.body.user, undefined);
+      }
+    } finally { config.superAdminSkipCode = false; }
   });
 });

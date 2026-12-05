@@ -38,6 +38,7 @@ export function LoginPage() {
     e.preventDefault(); setBusy(true); setError('');
     try {
       const d = await api('/auth/login', { method: 'POST', body: { email: form.email, password: form.password } });
+      if (d.user) { completeLogin(d.user); nav(loc.state?.from || homePathFor(d.user), { replace: true }); return; }
       setChallenge(d); setStep('code'); setForm((f) => ({ ...f, password: '' }));
     } catch (er) { setError(errMsg(er)); } finally { setBusy(false); }
   };

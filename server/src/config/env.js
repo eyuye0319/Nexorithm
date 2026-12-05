@@ -35,6 +35,8 @@ export const config = {
   maxEvidenceFiles: Number(process.env.MAX_EVIDENCE_FILES || 6),
   sessionTtlHours: 12,
   loginCodeTtlMinutes: 10,
+  // DEMO ONLY: let the Super Admin sign in with password alone. Ignored in production.
+  superAdminSkipCode: !isProd && process.env.SUPER_ADMIN_SKIP_CODE === 'true',
   maxFailedLogins: 5,
   lockoutMinutes: 15,
   smtp: {
